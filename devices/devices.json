@@ -1,0 +1,1328 @@
+[
+  {
+    "id": "legacy-budget-android-320",
+    "name": "Legacy Small / Budget Android",
+    "manufacturer": "Generic",
+    "category": "phone",
+    "viewportWidth": 320,
+    "viewportHeight": 568,
+    "devicePixelRatio": 1.5,
+    "orientations": [
+      "portrait",
+      "landscape"
+    ],
+    "source": "User-provided Ultimate Responsive Tester device & viewport database",
+    "verifiedAt": null,
+    "isGenericPreset": false
+  },
+  {
+    "id": "iphone-se-1st-gen",
+    "name": "Apple iPhone SE (1st Gen)",
+    "manufacturer": "Apple",
+    "category": "phone",
+    "viewportWidth": 320,
+    "viewportHeight": 568,
+    "devicePixelRatio": 2,
+    "orientations": [
+      "portrait",
+      "landscape"
+    ],
+    "source": "User-provided Ultimate Responsive Tester device & viewport database",
+    "verifiedAt": null,
+    "isGenericPreset": false
+  },
+  {
+    "id": "iphone-6-7-8-se",
+    "name": "Apple iPhone 6 / 7 / 8 / SE (2nd/3rd Gen)",
+    "manufacturer": "Apple",
+    "category": "phone",
+    "viewportWidth": 375,
+    "viewportHeight": 667,
+    "devicePixelRatio": 2,
+    "orientations": [
+      "portrait",
+      "landscape"
+    ],
+    "source": "User-provided Ultimate Responsive Tester device & viewport database",
+    "verifiedAt": null,
+    "isGenericPreset": false
+  },
+  {
+    "id": "iphone-x-xs-11pro-12mini-13mini",
+    "name": "Apple iPhone X / XS / 11 Pro / 12 mini / 13 mini",
+    "manufacturer": "Apple",
+    "category": "phone",
+    "viewportWidth": 375,
+    "viewportHeight": 812,
+    "devicePixelRatio": 3,
+    "orientations": [
+      "portrait",
+      "landscape"
+    ],
+    "source": "User-provided Ultimate Responsive Tester device & viewport database",
+    "verifiedAt": null,
+    "isGenericPreset": false
+  },
+  {
+    "id": "galaxy-a10e-small-android",
+    "name": "Samsung Galaxy A10e / Small Androids",
+    "manufacturer": "Samsung",
+    "category": "phone",
+    "viewportWidth": 360,
+    "viewportHeight": 740,
+    "devicePixelRatio": 2,
+    "orientations": [
+      "portrait",
+      "landscape"
+    ],
+    "source": "User-provided Ultimate Responsive Tester device & viewport database",
+    "verifiedAt": null,
+    "isGenericPreset": false
+  },
+  {
+    "id": "standard-android-base-s20-s25",
+    "name": "Standard Android Base (S20/S21/S22/S23/S24/S25)",
+    "manufacturer": "Generic",
+    "category": "phone",
+    "viewportWidth": 360,
+    "viewportHeight": 780,
+    "devicePixelRatio": 3,
+    "orientations": [
+      "portrait",
+      "landscape"
+    ],
+    "source": "User-provided Ultimate Responsive Tester device & viewport database",
+    "verifiedAt": null,
+    "isGenericPreset": false
+  },
+  {
+    "id": "compact-android-wide-360",
+    "name": "Compact Android Wide",
+    "manufacturer": "Generic",
+    "category": "phone",
+    "viewportWidth": 360,
+    "viewportHeight": 800,
+    "devicePixelRatio": 2,
+    "orientations": [
+      "portrait",
+      "landscape"
+    ],
+    "source": "User-provided Ultimate Responsive Tester device & viewport database",
+    "verifiedAt": null,
+    "isGenericPreset": false
+  },
+  {
+    "id": "iphone-12-13-14-15-16-16e",
+    "name": "Apple iPhone 12 / 13 / 14 / 15 / 16 / 16e",
+    "manufacturer": "Apple",
+    "category": "phone",
+    "viewportWidth": 390,
+    "viewportHeight": 844,
+    "devicePixelRatio": 3,
+    "orientations": [
+      "portrait",
+      "landscape"
+    ],
+    "source": "User-provided Ultimate Responsive Tester device & viewport database",
+    "verifiedAt": null,
+    "isGenericPreset": false
+  },
+  {
+    "id": "iphone-11-xr",
+    "name": "Apple iPhone 11 / XR",
+    "manufacturer": "Apple",
+    "category": "phone",
+    "viewportWidth": 414,
+    "viewportHeight": 896,
+    "devicePixelRatio": 2,
+    "orientations": [
+      "portrait",
+      "landscape"
+    ],
+    "source": "User-provided Ultimate Responsive Tester device & viewport database",
+    "verifiedAt": null,
+    "isGenericPreset": false
+  },
+  {
+    "id": "iphone-8-plus-7-plus-6s-plus",
+    "name": "Apple iPhone 8 Plus / 7 Plus / 6s Plus",
+    "manufacturer": "Apple",
+    "category": "phone",
+    "viewportWidth": 414,
+    "viewportHeight": 736,
+    "devicePixelRatio": 3,
+    "orientations": [
+      "portrait",
+      "landscape"
+    ],
+    "source": "User-provided Ultimate Responsive Tester device & viewport database",
+    "verifiedAt": null,
+    "isGenericPreset": false
+  },
+  {
+    "id": "xiaomi-13-14-redmi-note",
+    "name": "Xiaomi 13 / 14 / Redmi Note 12 / 13",
+    "manufacturer": "Xiaomi",
+    "category": "phone",
+    "viewportWidth": 393,
+    "viewportHeight": 873,
+    "devicePixelRatio": 3,
+    "orientations": [
+      "portrait",
+      "landscape"
+    ],
+    "source": "User-provided Ultimate Responsive Tester device & viewport database",
+    "verifiedAt": null,
+    "isGenericPreset": false
+  },
+  {
+    "id": "galaxy-a54-a55-f36-m34",
+    "name": "Samsung Galaxy A54 / A55 / F36 / M34",
+    "manufacturer": "Samsung",
+    "category": "phone",
+    "viewportWidth": 412,
+    "viewportHeight": 915,
+    "devicePixelRatio": 2.625,
+    "orientations": [
+      "portrait",
+      "landscape"
+    ],
+    "source": "User-provided Ultimate Responsive Tester device & viewport database",
+    "verifiedAt": null,
+    "isGenericPreset": false
+  },
+  {
+    "id": "galaxy-s21-ultra-s25-ultra",
+    "name": "Samsung Galaxy S21 Ultra / S22 Ultra / S23 Ultra / S24 Ultra / S25 Ultra",
+    "manufacturer": "Samsung",
+    "category": "phone",
+    "viewportWidth": 412,
+    "viewportHeight": 889,
+    "devicePixelRatio": 3.5,
+    "orientations": [
+      "portrait",
+      "landscape"
+    ],
+    "source": "User-provided Ultimate Responsive Tester device & viewport database",
+    "verifiedAt": null,
+    "isGenericPreset": false
+  },
+  {
+    "id": "pixel-6-7-8-9",
+    "name": "Google Pixel 6 / 6a / 7 / 7a / 8 / 8a / 9",
+    "manufacturer": "Google",
+    "category": "phone",
+    "viewportWidth": 412,
+    "viewportHeight": 915,
+    "devicePixelRatio": 2.625,
+    "orientations": [
+      "portrait",
+      "landscape"
+    ],
+    "source": "User-provided Ultimate Responsive Tester device & viewport database",
+    "verifiedAt": null,
+    "isGenericPreset": false
+  },
+  {
+    "id": "oneplus-11-12-nord",
+    "name": "OnePlus 11 / 12 / 12R / Nord",
+    "manufacturer": "OnePlus",
+    "category": "phone",
+    "viewportWidth": 412,
+    "viewportHeight": 915,
+    "devicePixelRatio": 3.5,
+    "orientations": [
+      "portrait",
+      "landscape"
+    ],
+    "source": "User-provided Ultimate Responsive Tester device & viewport database",
+    "verifiedAt": null,
+    "isGenericPreset": false
+  },
+  {
+    "id": "iphone-12-13-14-pro-max",
+    "name": "Apple iPhone 12 Pro Max / 13 Pro Max / 14 Pro Max",
+    "manufacturer": "Apple",
+    "category": "phone",
+    "viewportWidth": 428,
+    "viewportHeight": 926,
+    "devicePixelRatio": 3,
+    "orientations": [
+      "portrait",
+      "landscape"
+    ],
+    "source": "User-provided Ultimate Responsive Tester device & viewport database",
+    "verifiedAt": null,
+    "isGenericPreset": false
+  },
+  {
+    "id": "iphone-14-15-16-plus",
+    "name": "Apple iPhone 14 Plus / 15 Plus / 16 Plus",
+    "manufacturer": "Apple",
+    "category": "phone",
+    "viewportWidth": 430,
+    "viewportHeight": 932,
+    "devicePixelRatio": 3,
+    "orientations": [
+      "portrait",
+      "landscape"
+    ],
+    "source": "User-provided Ultimate Responsive Tester device & viewport database",
+    "verifiedAt": null,
+    "isGenericPreset": false
+  },
+  {
+    "id": "iphone-15-16-pro-max",
+    "name": "Apple iPhone 15 Pro Max / 16 Pro Max",
+    "manufacturer": "Apple",
+    "category": "phone",
+    "viewportWidth": 440,
+    "viewportHeight": 956,
+    "devicePixelRatio": 3,
+    "orientations": [
+      "portrait",
+      "landscape"
+    ],
+    "source": "User-provided Ultimate Responsive Tester device & viewport database",
+    "verifiedAt": null,
+    "isGenericPreset": false
+  },
+  {
+    "id": "pixel-8-pro-9-pro-xl",
+    "name": "Google Pixel 8 Pro / 9 Pro XL",
+    "manufacturer": "Google",
+    "category": "phone",
+    "viewportWidth": 448,
+    "viewportHeight": 997,
+    "devicePixelRatio": 3,
+    "orientations": [
+      "portrait",
+      "landscape"
+    ],
+    "source": "User-provided Ultimate Responsive Tester device & viewport database",
+    "verifiedAt": null,
+    "isGenericPreset": false
+  },
+  {
+    "id": "sony-xperia-1-v-vi",
+    "name": "Sony Xperia 1 V / VI (21:9 Cinema)",
+    "manufacturer": "Sony",
+    "category": "phone",
+    "viewportWidth": 412,
+    "viewportHeight": 960,
+    "devicePixelRatio": 3.5,
+    "orientations": [
+      "portrait",
+      "landscape"
+    ],
+    "source": "User-provided Ultimate Responsive Tester device & viewport database",
+    "verifiedAt": null,
+    "isGenericPreset": false
+  },
+  {
+    "id": "galaxy-z-flip-outer",
+    "name": "Samsung Galaxy Z Flip (Outer Cover)",
+    "manufacturer": "Samsung",
+    "category": "foldable",
+    "viewportWidth": 300,
+    "viewportHeight": 720,
+    "devicePixelRatio": 2,
+    "orientations": [
+      "portrait",
+      "landscape"
+    ],
+    "source": "User-provided Ultimate Responsive Tester device & viewport database",
+    "verifiedAt": null,
+    "isGenericPreset": false
+  },
+  {
+    "id": "galaxy-z-flip-unfolded",
+    "name": "Samsung Galaxy Z Flip (Unfolded Main Screen)",
+    "manufacturer": "Samsung",
+    "category": "foldable",
+    "viewportWidth": 360,
+    "viewportHeight": 840,
+    "devicePixelRatio": 3,
+    "orientations": [
+      "portrait",
+      "landscape"
+    ],
+    "source": "User-provided Ultimate Responsive Tester device & viewport database",
+    "verifiedAt": null,
+    "isGenericPreset": false
+  },
+  {
+    "id": "motorola-razr-main",
+    "name": "Motorola Razr+ / Razr 40 Ultra (Main)",
+    "manufacturer": "Motorola",
+    "category": "foldable",
+    "viewportWidth": 412,
+    "viewportHeight": 906,
+    "devicePixelRatio": 3,
+    "orientations": [
+      "portrait",
+      "landscape"
+    ],
+    "source": "User-provided Ultimate Responsive Tester device & viewport database",
+    "verifiedAt": null,
+    "isGenericPreset": false
+  },
+  {
+    "id": "galaxy-z-fold-outer-cover",
+    "name": "Samsung Galaxy Z Fold 5 / 6 / 7 (Outer Cover Screen)",
+    "manufacturer": "Samsung",
+    "category": "foldable",
+    "viewportWidth": 412,
+    "viewportHeight": 960,
+    "devicePixelRatio": 2.625,
+    "orientations": [
+      "portrait",
+      "landscape"
+    ],
+    "source": "User-provided Ultimate Responsive Tester device & viewport database",
+    "verifiedAt": null,
+    "isGenericPreset": false
+  },
+  {
+    "id": "galaxy-z-fold-inner-unfolded",
+    "name": "Samsung Galaxy Z Fold 5 / 6 / 7 (Inner Main Unfolded)",
+    "manufacturer": "Samsung",
+    "category": "foldable",
+    "viewportWidth": 904,
+    "viewportHeight": 1092,
+    "devicePixelRatio": 2.625,
+    "orientations": [
+      "portrait",
+      "landscape"
+    ],
+    "source": "User-provided Ultimate Responsive Tester device & viewport database",
+    "verifiedAt": null,
+    "isGenericPreset": false
+  },
+  {
+    "id": "pixel-fold-outer-cover",
+    "name": "Google Pixel Fold / 9 Pro Fold (Outer Cover Screen)",
+    "manufacturer": "Google",
+    "category": "foldable",
+    "viewportWidth": 412,
+    "viewportHeight": 924,
+    "devicePixelRatio": 2.625,
+    "orientations": [
+      "portrait",
+      "landscape"
+    ],
+    "source": "User-provided Ultimate Responsive Tester device & viewport database",
+    "verifiedAt": null,
+    "isGenericPreset": false
+  },
+  {
+    "id": "pixel-fold-inner-unfolded",
+    "name": "Google Pixel Fold / 9 Pro Fold (Inner Main Unfolded)",
+    "manufacturer": "Google",
+    "category": "foldable",
+    "viewportWidth": 841,
+    "viewportHeight": 701,
+    "devicePixelRatio": 2.625,
+    "orientations": [
+      "portrait",
+      "landscape"
+    ],
+    "source": "User-provided Ultimate Responsive Tester device & viewport database",
+    "verifiedAt": null,
+    "isGenericPreset": false
+  },
+  {
+    "id": "oneplus-open-oppo-find-n3",
+    "name": "OnePlus Open / OPPO Find N3 (Unfolded)",
+    "manufacturer": "OnePlus",
+    "category": "foldable",
+    "viewportWidth": 896,
+    "viewportHeight": 972,
+    "devicePixelRatio": 2.8,
+    "orientations": [
+      "portrait",
+      "landscape"
+    ],
+    "source": "User-provided Ultimate Responsive Tester device & viewport database",
+    "verifiedAt": null,
+    "isGenericPreset": false
+  },
+  {
+    "id": "asus-zenbook-fold-tablet",
+    "name": "Asus Zenbook Fold (Tablet Mode)",
+    "manufacturer": "Asus",
+    "category": "foldable",
+    "viewportWidth": 853,
+    "viewportHeight": 1280,
+    "devicePixelRatio": 1.5,
+    "orientations": [
+      "portrait",
+      "landscape"
+    ],
+    "source": "User-provided Ultimate Responsive Tester device & viewport database",
+    "verifiedAt": null,
+    "isGenericPreset": false
+  },
+  {
+    "id": "amazon-fire-7",
+    "name": "Amazon Fire 7",
+    "manufacturer": "Amazon",
+    "category": "tablet",
+    "viewportWidth": 600,
+    "viewportHeight": 1024,
+    "devicePixelRatio": 1,
+    "orientations": [
+      "portrait",
+      "landscape"
+    ],
+    "source": "User-provided Ultimate Responsive Tester device & viewport database",
+    "verifiedAt": null,
+    "isGenericPreset": false
+  },
+  {
+    "id": "amazon-fire-hd-8",
+    "name": "Amazon Fire HD 8",
+    "manufacturer": "Amazon",
+    "category": "tablet",
+    "viewportWidth": 800,
+    "viewportHeight": 1280,
+    "devicePixelRatio": 1.5,
+    "orientations": [
+      "portrait",
+      "landscape"
+    ],
+    "source": "User-provided Ultimate Responsive Tester device & viewport database",
+    "verifiedAt": null,
+    "isGenericPreset": false
+  },
+  {
+    "id": "android-7-inch-kindle-fire-hd",
+    "name": "Android 7-inch / Kindle Fire HD",
+    "manufacturer": "Generic",
+    "category": "tablet",
+    "viewportWidth": 600,
+    "viewportHeight": 960,
+    "devicePixelRatio": 1.5,
+    "orientations": [
+      "portrait",
+      "landscape"
+    ],
+    "source": "User-provided Ultimate Responsive Tester device & viewport database",
+    "verifiedAt": null,
+    "isGenericPreset": false
+  },
+  {
+    "id": "ipad-mini-1-5",
+    "name": "Apple iPad mini (1st-5th Gen)",
+    "manufacturer": "Apple",
+    "category": "tablet",
+    "viewportWidth": 768,
+    "viewportHeight": 1024,
+    "devicePixelRatio": 2,
+    "orientations": [
+      "portrait",
+      "landscape"
+    ],
+    "source": "User-provided Ultimate Responsive Tester device & viewport database",
+    "verifiedAt": null,
+    "isGenericPreset": false
+  },
+  {
+    "id": "ipad-mini-6-a17-pro",
+    "name": "Apple iPad mini (6th Gen / A17 Pro)",
+    "manufacturer": "Apple",
+    "category": "tablet",
+    "viewportWidth": 744,
+    "viewportHeight": 1133,
+    "devicePixelRatio": 2,
+    "orientations": [
+      "portrait",
+      "landscape"
+    ],
+    "source": "User-provided Ultimate Responsive Tester device & viewport database",
+    "verifiedAt": null,
+    "isGenericPreset": false
+  },
+  {
+    "id": "nexus-7-small-android-tablet",
+    "name": "Google Nexus 7 / Small Android Tablet",
+    "manufacturer": "Google",
+    "category": "tablet",
+    "viewportWidth": 600,
+    "viewportHeight": 960,
+    "devicePixelRatio": 2,
+    "orientations": [
+      "portrait",
+      "landscape"
+    ],
+    "source": "User-provided Ultimate Responsive Tester device & viewport database",
+    "verifiedAt": null,
+    "isGenericPreset": false
+  },
+  {
+    "id": "ipad-9th-gen-older",
+    "name": "Apple iPad (9th Gen & older)",
+    "manufacturer": "Apple",
+    "category": "tablet",
+    "viewportWidth": 768,
+    "viewportHeight": 1024,
+    "devicePixelRatio": 2,
+    "orientations": [
+      "portrait",
+      "landscape"
+    ],
+    "source": "User-provided Ultimate Responsive Tester device & viewport database",
+    "verifiedAt": null,
+    "isGenericPreset": false
+  },
+  {
+    "id": "ipad-10th-air-11",
+    "name": "Apple iPad (10th Gen) / iPad Air 11\"",
+    "manufacturer": "Apple",
+    "category": "tablet",
+    "viewportWidth": 820,
+    "viewportHeight": 1180,
+    "devicePixelRatio": 2,
+    "orientations": [
+      "portrait",
+      "landscape"
+    ],
+    "source": "User-provided Ultimate Responsive Tester device & viewport database",
+    "verifiedAt": null,
+    "isGenericPreset": false
+  },
+  {
+    "id": "ipad-pro-11-m1-m2-m4",
+    "name": "Apple iPad Pro 11\" (M1 / M2 / M4)",
+    "manufacturer": "Apple",
+    "category": "tablet",
+    "viewportWidth": 834,
+    "viewportHeight": 1210,
+    "devicePixelRatio": 2,
+    "orientations": [
+      "portrait",
+      "landscape"
+    ],
+    "source": "User-provided Ultimate Responsive Tester device & viewport database",
+    "verifiedAt": null,
+    "isGenericPreset": false
+  },
+  {
+    "id": "ipad-air-13-pro-12-9-13",
+    "name": "Apple iPad Air 13\" / iPad Pro 12.9\" / Pro 13\"",
+    "manufacturer": "Apple",
+    "category": "tablet",
+    "viewportWidth": 1024,
+    "viewportHeight": 1366,
+    "devicePixelRatio": 2,
+    "orientations": [
+      "portrait",
+      "landscape"
+    ],
+    "source": "User-provided Ultimate Responsive Tester device & viewport database",
+    "verifiedAt": null,
+    "isGenericPreset": false
+  },
+  {
+    "id": "galaxy-tab-a8-a9",
+    "name": "Samsung Galaxy Tab A8 / A9",
+    "manufacturer": "Samsung",
+    "category": "tablet",
+    "viewportWidth": 800,
+    "viewportHeight": 1280,
+    "devicePixelRatio": 1.5,
+    "orientations": [
+      "portrait",
+      "landscape"
+    ],
+    "source": "User-provided Ultimate Responsive Tester device & viewport database",
+    "verifiedAt": null,
+    "isGenericPreset": false
+  },
+  {
+    "id": "galaxy-tab-s8-s9-s10",
+    "name": "Samsung Galaxy Tab S8 / S9 / S10",
+    "manufacturer": "Samsung",
+    "category": "tablet",
+    "viewportWidth": 800,
+    "viewportHeight": 1280,
+    "devicePixelRatio": 2,
+    "orientations": [
+      "portrait",
+      "landscape"
+    ],
+    "source": "User-provided Ultimate Responsive Tester device & viewport database",
+    "verifiedAt": null,
+    "isGenericPreset": false
+  },
+  {
+    "id": "galaxy-tab-s9-ultra-s10-ultra",
+    "name": "Samsung Galaxy Tab S9 Ultra / S10 Ultra",
+    "manufacturer": "Samsung",
+    "category": "tablet",
+    "viewportWidth": 1080,
+    "viewportHeight": 1728,
+    "devicePixelRatio": 2,
+    "orientations": [
+      "portrait",
+      "landscape"
+    ],
+    "source": "User-provided Ultimate Responsive Tester device & viewport database",
+    "verifiedAt": null,
+    "isGenericPreset": false
+  },
+  {
+    "id": "surface-pro-8-9-10",
+    "name": "Microsoft Surface Pro 8 / 9 / 10 / Copilot+",
+    "manufacturer": "Microsoft",
+    "category": "tablet",
+    "viewportWidth": 960,
+    "viewportHeight": 1440,
+    "devicePixelRatio": 2,
+    "orientations": [
+      "portrait",
+      "landscape"
+    ],
+    "source": "User-provided Ultimate Responsive Tester device & viewport database",
+    "verifiedAt": null,
+    "isGenericPreset": false
+  },
+  {
+    "id": "surface-go-3-4",
+    "name": "Microsoft Surface Go 3 / 4",
+    "manufacturer": "Microsoft",
+    "category": "tablet",
+    "viewportWidth": 800,
+    "viewportHeight": 1200,
+    "devicePixelRatio": 1.5,
+    "orientations": [
+      "portrait",
+      "landscape"
+    ],
+    "source": "User-provided Ultimate Responsive Tester device & viewport database",
+    "verifiedAt": null,
+    "isGenericPreset": false
+  },
+  {
+    "id": "ipad-pro-12-9-13-landscape",
+    "name": "Apple iPad Pro 12.9\" / 13\" (Landscape)",
+    "manufacturer": "Apple",
+    "category": "laptop",
+    "viewportWidth": 1366,
+    "viewportHeight": 1024,
+    "devicePixelRatio": 2,
+    "orientations": [
+      "landscape"
+    ],
+    "source": "User-provided Ultimate Responsive Tester device & viewport database",
+    "verifiedAt": null,
+    "isGenericPreset": false
+  },
+  {
+    "id": "budget-windows-laptop-chromebook",
+    "name": "Budget Windows Laptop / HD Chromebook",
+    "manufacturer": "Generic",
+    "category": "laptop",
+    "viewportWidth": 1366,
+    "viewportHeight": 768,
+    "devicePixelRatio": 1,
+    "orientations": [
+      "landscape"
+    ],
+    "source": "User-provided Ultimate Responsive Tester device & viewport database",
+    "verifiedAt": null,
+    "isGenericPreset": false
+  },
+  {
+    "id": "surface-laptop-go",
+    "name": "Microsoft Surface Laptop Go",
+    "manufacturer": "Microsoft",
+    "category": "laptop",
+    "viewportWidth": 1280,
+    "viewportHeight": 853,
+    "devicePixelRatio": 1.5,
+    "orientations": [
+      "landscape"
+    ],
+    "source": "User-provided Ultimate Responsive Tester device & viewport database",
+    "verifiedAt": null,
+    "isGenericPreset": false
+  },
+  {
+    "id": "legacy-12-netbook",
+    "name": "Legacy 12\" Netbook / Old Laptop",
+    "manufacturer": "Generic",
+    "category": "laptop",
+    "viewportWidth": 1024,
+    "viewportHeight": 600,
+    "devicePixelRatio": 1,
+    "orientations": [
+      "landscape"
+    ],
+    "source": "User-provided Ultimate Responsive Tester device & viewport database",
+    "verifiedAt": null,
+    "isGenericPreset": false
+  },
+  {
+    "id": "standard-hd-compact-laptop",
+    "name": "Standard HD Compact Laptop",
+    "manufacturer": "Generic",
+    "category": "laptop",
+    "viewportWidth": 1280,
+    "viewportHeight": 800,
+    "devicePixelRatio": 1,
+    "orientations": [
+      "landscape"
+    ],
+    "source": "User-provided Ultimate Responsive Tester device & viewport database",
+    "verifiedAt": null,
+    "isGenericPreset": false
+  },
+  {
+    "id": "windows-fhd-125-scaled",
+    "name": "Standard Windows FHD (125% OS Scaled Default)",
+    "manufacturer": "Generic",
+    "category": "laptop",
+    "viewportWidth": 1536,
+    "viewportHeight": 864,
+    "devicePixelRatio": 1.25,
+    "orientations": [
+      "landscape"
+    ],
+    "source": "User-provided Ultimate Responsive Tester device & viewport database",
+    "verifiedAt": null,
+    "isGenericPreset": false
+  },
+  {
+    "id": "windows-fhd-ultrabook-150",
+    "name": "Windows FHD Ultrabook (150% OS Scaled Default)",
+    "manufacturer": "Generic",
+    "category": "laptop",
+    "viewportWidth": 1280,
+    "viewportHeight": 720,
+    "devicePixelRatio": 1.5,
+    "orientations": [
+      "landscape"
+    ],
+    "source": "User-provided Ultimate Responsive Tester device & viewport database",
+    "verifiedAt": null,
+    "isGenericPreset": false
+  },
+  {
+    "id": "macbook-air-13-m1-m4",
+    "name": "Apple MacBook Air 13\" (M1 / M2 / M3 / M4 Default Scaled)",
+    "manufacturer": "Apple",
+    "category": "laptop",
+    "viewportWidth": 1470,
+    "viewportHeight": 956,
+    "devicePixelRatio": 2,
+    "orientations": [
+      "landscape"
+    ],
+    "source": "User-provided Ultimate Responsive Tester device & viewport database",
+    "verifiedAt": null,
+    "isGenericPreset": false
+  },
+  {
+    "id": "macbook-air-15-m2-m4",
+    "name": "Apple MacBook Air 15\" (M2 / M3 / M4 Default Scaled)",
+    "manufacturer": "Apple",
+    "category": "laptop",
+    "viewportWidth": 1710,
+    "viewportHeight": 1107,
+    "devicePixelRatio": 2,
+    "orientations": [
+      "landscape"
+    ],
+    "source": "User-provided Ultimate Responsive Tester device & viewport database",
+    "verifiedAt": null,
+    "isGenericPreset": false
+  },
+  {
+    "id": "macbook-pro-14-m1-m4",
+    "name": "Apple MacBook Pro 14\" (M1 / M2 / M3 / M4 Default Scaled)",
+    "manufacturer": "Apple",
+    "category": "laptop",
+    "viewportWidth": 1512,
+    "viewportHeight": 982,
+    "devicePixelRatio": 2,
+    "orientations": [
+      "landscape"
+    ],
+    "source": "User-provided Ultimate Responsive Tester device & viewport database",
+    "verifiedAt": null,
+    "isGenericPreset": false
+  },
+  {
+    "id": "macbook-pro-16-m1-m4",
+    "name": "Apple MacBook Pro 16\" (M1 / M2 / M3 / M4 Default Scaled)",
+    "manufacturer": "Apple",
+    "category": "laptop",
+    "viewportWidth": 1728,
+    "viewportHeight": 1117,
+    "devicePixelRatio": 2,
+    "orientations": [
+      "landscape"
+    ],
+    "source": "User-provided Ultimate Responsive Tester device & viewport database",
+    "verifiedAt": null,
+    "isGenericPreset": false
+  },
+  {
+    "id": "windows-laptop-1440p-150",
+    "name": "Mid-Range Windows Laptop (1440p Screen @ 150% Scale)",
+    "manufacturer": "Generic",
+    "category": "laptop",
+    "viewportWidth": 1707,
+    "viewportHeight": 960,
+    "devicePixelRatio": 1.5,
+    "orientations": [
+      "landscape"
+    ],
+    "source": "User-provided Ultimate Responsive Tester device & viewport database",
+    "verifiedAt": null,
+    "isGenericPreset": false
+  },
+  {
+    "id": "desktop-fhd-1080p",
+    "name": "Standard Full HD 1080p Desktop",
+    "manufacturer": "Generic",
+    "category": "desktop",
+    "viewportWidth": 1920,
+    "viewportHeight": 1080,
+    "devicePixelRatio": 1,
+    "orientations": [
+      "landscape"
+    ],
+    "source": "User-provided Ultimate Responsive Tester device & viewport database",
+    "verifiedAt": null,
+    "isGenericPreset": false
+  },
+  {
+    "id": "legacy-workstation-monitor",
+    "name": "Legacy 19\" / 22\" Workstation Monitor",
+    "manufacturer": "Generic",
+    "category": "desktop",
+    "viewportWidth": 1600,
+    "viewportHeight": 900,
+    "devicePixelRatio": 1,
+    "orientations": [
+      "landscape"
+    ],
+    "source": "User-provided Ultimate Responsive Tester device & viewport database",
+    "verifiedAt": null,
+    "isGenericPreset": false
+  },
+  {
+    "id": "legacy-uxga-monitor",
+    "name": "Legacy UXGA Monitor",
+    "manufacturer": "Generic",
+    "category": "desktop",
+    "viewportWidth": 1600,
+    "viewportHeight": 1200,
+    "devicePixelRatio": 1,
+    "orientations": [
+      "landscape"
+    ],
+    "source": "User-provided Ultimate Responsive Tester device & viewport database",
+    "verifiedAt": null,
+    "isGenericPreset": false
+  },
+  {
+    "id": "desktop-qhd-1440p",
+    "name": "2K Quad HD (QHD) Desktop Monitor",
+    "manufacturer": "Generic",
+    "category": "desktop",
+    "viewportWidth": 2560,
+    "viewportHeight": 1440,
+    "devicePixelRatio": 1,
+    "orientations": [
+      "landscape"
+    ],
+    "source": "User-provided Ultimate Responsive Tester device & viewport database",
+    "verifiedAt": null,
+    "isGenericPreset": false
+  },
+  {
+    "id": "studio-display-27-imac-27",
+    "name": "Apple Studio Display 27\" / iMac 27\" (Retina Scaled)",
+    "manufacturer": "Apple",
+    "category": "desktop",
+    "viewportWidth": 2560,
+    "viewportHeight": 1440,
+    "devicePixelRatio": 2,
+    "orientations": [
+      "landscape"
+    ],
+    "source": "User-provided Ultimate Responsive Tester device & viewport database",
+    "verifiedAt": null,
+    "isGenericPreset": false
+  },
+  {
+    "id": "imac-24-4-5k-scaled",
+    "name": "Apple iMac 24\" (4.5K Scaled Default)",
+    "manufacturer": "Apple",
+    "category": "desktop",
+    "viewportWidth": 2240,
+    "viewportHeight": 1260,
+    "devicePixelRatio": 2,
+    "orientations": [
+      "landscape"
+    ],
+    "source": "User-provided Ultimate Responsive Tester device & viewport database",
+    "verifiedAt": null,
+    "isGenericPreset": false
+  },
+  {
+    "id": "ultrawide-21-9",
+    "name": "Ultrawide 21:9 Monitor",
+    "manufacturer": "Generic",
+    "category": "desktop",
+    "viewportWidth": 3440,
+    "viewportHeight": 1440,
+    "devicePixelRatio": 1,
+    "orientations": [
+      "landscape"
+    ],
+    "source": "User-provided Ultimate Responsive Tester device & viewport database",
+    "verifiedAt": null,
+    "isGenericPreset": false
+  },
+  {
+    "id": "super-ultrawide-32-9",
+    "name": "Super Ultrawide 32:9 Gaming Monitor",
+    "manufacturer": "Generic",
+    "category": "desktop",
+    "viewportWidth": 5120,
+    "viewportHeight": 1440,
+    "devicePixelRatio": 1,
+    "orientations": [
+      "landscape"
+    ],
+    "source": "User-provided Ultimate Responsive Tester device & viewport database",
+    "verifiedAt": null,
+    "isGenericPreset": false
+  },
+  {
+    "id": "desktop-4k-uhd",
+    "name": "4K UHD Desktop / TV Monitor",
+    "manufacturer": "Generic",
+    "category": "desktop",
+    "viewportWidth": 3840,
+    "viewportHeight": 2160,
+    "devicePixelRatio": 1,
+    "orientations": [
+      "landscape"
+    ],
+    "source": "User-provided Ultimate Responsive Tester device & viewport database",
+    "verifiedAt": null,
+    "isGenericPreset": false
+  },
+  {
+    "id": "pro-display-xdr-32",
+    "name": "Apple Pro Display XDR 32\"",
+    "manufacturer": "Apple",
+    "category": "desktop",
+    "viewportWidth": 3008,
+    "viewportHeight": 1692,
+    "devicePixelRatio": 2,
+    "orientations": [
+      "landscape"
+    ],
+    "source": "User-provided Ultimate Responsive Tester device & viewport database",
+    "verifiedAt": null,
+    "isGenericPreset": false
+  },
+  {
+    "id": "desktop-5k-uhd",
+    "name": "5K UHD Monitor",
+    "manufacturer": "Generic",
+    "category": "desktop",
+    "viewportWidth": 5120,
+    "viewportHeight": 2880,
+    "devicePixelRatio": 1,
+    "orientations": [
+      "landscape"
+    ],
+    "source": "User-provided Ultimate Responsive Tester device & viewport database",
+    "verifiedAt": null,
+    "isGenericPreset": false
+  },
+  {
+    "id": "apple-watch-45mm",
+    "name": "Apple Watch Series 7 / 8 / 9 / 10 (45mm)",
+    "manufacturer": "Apple",
+    "category": "wearable",
+    "viewportWidth": 198,
+    "viewportHeight": 242,
+    "devicePixelRatio": 2,
+    "orientations": [
+      "portrait"
+    ],
+    "source": "User-provided Ultimate Responsive Tester device & viewport database",
+    "verifiedAt": null,
+    "isGenericPreset": false
+  },
+  {
+    "id": "apple-watch-ultra-49mm",
+    "name": "Apple Watch Ultra / Ultra 2 (49mm)",
+    "manufacturer": "Apple",
+    "category": "wearable",
+    "viewportWidth": 205,
+    "viewportHeight": 251,
+    "devicePixelRatio": 2,
+    "orientations": [
+      "portrait"
+    ],
+    "source": "User-provided Ultimate Responsive Tester device & viewport database",
+    "verifiedAt": null,
+    "isGenericPreset": false
+  },
+  {
+    "id": "android-wear-os-square",
+    "name": "Android Wear OS (Generic Square)",
+    "manufacturer": "Generic",
+    "category": "wearable",
+    "viewportWidth": 200,
+    "viewportHeight": 200,
+    "devicePixelRatio": 1.5,
+    "orientations": [
+      "portrait"
+    ],
+    "source": "User-provided Ultimate Responsive Tester device & viewport database",
+    "verifiedAt": null,
+    "isGenericPreset": false
+  },
+  {
+    "id": "smart-tv-fhd",
+    "name": "Full HD Smart TV Interface",
+    "manufacturer": "Generic",
+    "category": "tv",
+    "viewportWidth": 1920,
+    "viewportHeight": 1080,
+    "devicePixelRatio": 1,
+    "orientations": [
+      "landscape"
+    ],
+    "source": "User-provided Ultimate Responsive Tester device & viewport database",
+    "verifiedAt": null,
+    "isGenericPreset": false
+  },
+  {
+    "id": "smart-tv-4k",
+    "name": "4K Smart TV Interface",
+    "manufacturer": "Generic",
+    "category": "tv",
+    "viewportWidth": 3840,
+    "viewportHeight": 2160,
+    "devicePixelRatio": 1,
+    "orientations": [
+      "landscape"
+    ],
+    "source": "User-provided Ultimate Responsive Tester device & viewport database",
+    "verifiedAt": null,
+    "isGenericPreset": false
+  },
+  {
+    "id": "bp-xs-320",
+    "name": "XS - Extra Small Phones (Minimum Width)",
+    "manufacturer": "Generic",
+    "category": "breakpoint",
+    "viewportWidth": 320,
+    "viewportHeight": 568,
+    "devicePixelRatio": 1,
+    "orientations": [
+      "portrait",
+      "landscape"
+    ],
+    "source": "User-provided Ultimate Responsive Tester device & viewport database",
+    "verifiedAt": null,
+    "isGenericPreset": true
+  },
+  {
+    "id": "bp-sm-375",
+    "name": "SM - Small Mobile",
+    "manufacturer": "Generic",
+    "category": "breakpoint",
+    "viewportWidth": 375,
+    "viewportHeight": 667,
+    "devicePixelRatio": 1,
+    "orientations": [
+      "portrait",
+      "landscape"
+    ],
+    "source": "User-provided Ultimate Responsive Tester device & viewport database",
+    "verifiedAt": null,
+    "isGenericPreset": true
+  },
+  {
+    "id": "bp-md-425",
+    "name": "MD - Large Mobile",
+    "manufacturer": "Generic",
+    "category": "breakpoint",
+    "viewportWidth": 425,
+    "viewportHeight": 900,
+    "devicePixelRatio": 1,
+    "orientations": [
+      "portrait",
+      "landscape"
+    ],
+    "source": "User-provided Ultimate Responsive Tester device & viewport database",
+    "verifiedAt": null,
+    "isGenericPreset": true
+  },
+  {
+    "id": "bp-tab-portrait-768",
+    "name": "TAB_PORTRAIT - Tablet Vertical",
+    "manufacturer": "Generic",
+    "category": "breakpoint",
+    "viewportWidth": 768,
+    "viewportHeight": 1024,
+    "devicePixelRatio": 1,
+    "orientations": [
+      "portrait",
+      "landscape"
+    ],
+    "source": "User-provided Ultimate Responsive Tester device & viewport database",
+    "verifiedAt": null,
+    "isGenericPreset": true
+  },
+  {
+    "id": "bp-tab-landscape-1024",
+    "name": "TAB_LANDSCAPE - Tablet Horizontal",
+    "manufacturer": "Generic",
+    "category": "breakpoint",
+    "viewportWidth": 1024,
+    "viewportHeight": 768,
+    "devicePixelRatio": 1,
+    "orientations": [
+      "portrait",
+      "landscape"
+    ],
+    "source": "User-provided Ultimate Responsive Tester device & viewport database",
+    "verifiedAt": null,
+    "isGenericPreset": true
+  },
+  {
+    "id": "bp-laptop-sm-1280",
+    "name": "LAPTOP_SM - Small Laptop",
+    "manufacturer": "Generic",
+    "category": "breakpoint",
+    "viewportWidth": 1280,
+    "viewportHeight": 800,
+    "devicePixelRatio": 1,
+    "orientations": [
+      "landscape"
+    ],
+    "source": "User-provided Ultimate Responsive Tester device & viewport database",
+    "verifiedAt": null,
+    "isGenericPreset": true
+  },
+  {
+    "id": "bp-laptop-md-1440",
+    "name": "LAPTOP_MD - Medium Laptop",
+    "manufacturer": "Generic",
+    "category": "breakpoint",
+    "viewportWidth": 1440,
+    "viewportHeight": 900,
+    "devicePixelRatio": 1,
+    "orientations": [
+      "landscape"
+    ],
+    "source": "User-provided Ultimate Responsive Tester device & viewport database",
+    "verifiedAt": null,
+    "isGenericPreset": true
+  },
+  {
+    "id": "bp-desktop-hd-1920",
+    "name": "DESKTOP_HD - Standard 1080p",
+    "manufacturer": "Generic",
+    "category": "breakpoint",
+    "viewportWidth": 1920,
+    "viewportHeight": 1080,
+    "devicePixelRatio": 1,
+    "orientations": [
+      "landscape"
+    ],
+    "source": "User-provided Ultimate Responsive Tester device & viewport database",
+    "verifiedAt": null,
+    "isGenericPreset": true
+  },
+  {
+    "id": "bp-desktop-2k-2560",
+    "name": "DESKTOP_2K - QHD Display",
+    "manufacturer": "Generic",
+    "category": "breakpoint",
+    "viewportWidth": 2560,
+    "viewportHeight": 1440,
+    "devicePixelRatio": 1,
+    "orientations": [
+      "landscape"
+    ],
+    "source": "User-provided Ultimate Responsive Tester device & viewport database",
+    "verifiedAt": null,
+    "isGenericPreset": true
+  },
+  {
+    "id": "bp-desktop-ultrawide-3440",
+    "name": "DESKTOP_ULTRAWIDE - Ultrawide Screen",
+    "manufacturer": "Generic",
+    "category": "breakpoint",
+    "viewportWidth": 3440,
+    "viewportHeight": 1440,
+    "devicePixelRatio": 1,
+    "orientations": [
+      "landscape"
+    ],
+    "source": "User-provided Ultimate Responsive Tester device & viewport database",
+    "verifiedAt": null,
+    "isGenericPreset": true
+  },
+  {
+    "id": "bp-desktop-4k-3840",
+    "name": "DESKTOP_4K - 4K UHD Screen",
+    "manufacturer": "Generic",
+    "category": "breakpoint",
+    "viewportWidth": 3840,
+    "viewportHeight": 2160,
+    "devicePixelRatio": 1,
+    "orientations": [
+      "landscape"
+    ],
+    "source": "User-provided Ultimate Responsive Tester device & viewport database",
+    "verifiedAt": null,
+    "isGenericPreset": true
+  },
+  {
+    "id": "iphone-16-pro",
+    "name": "Apple iPhone 16 Pro",
+    "manufacturer": "Apple",
+    "category": "phone",
+    "viewportWidth": 402,
+    "viewportHeight": 874,
+    "devicePixelRatio": 3,
+    "orientations": [
+      "portrait",
+      "landscape"
+    ],
+    "source": "User-provided Ultimate Responsive Tester device & viewport database",
+    "verifiedAt": null,
+    "isGenericPreset": false
+  },
+  {
+    "id": "iphone-15-15-pro",
+    "name": "Apple iPhone 15 / 15 Pro",
+    "manufacturer": "Apple",
+    "category": "phone",
+    "viewportWidth": 393,
+    "viewportHeight": 852,
+    "devicePixelRatio": 3,
+    "orientations": [
+      "portrait",
+      "landscape"
+    ],
+    "source": "User-provided Ultimate Responsive Tester device & viewport database",
+    "verifiedAt": null,
+    "isGenericPreset": false
+  }
+]
