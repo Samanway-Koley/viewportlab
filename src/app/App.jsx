@@ -48,7 +48,7 @@ import { SavedWorkspacesPage } from '../pages/SavedWorkspacesPage';
 import { SettingsPage } from '../pages/SettingsPage';
 
 // Link opened by the sidebar GitHub icon. Change to your repository URL.
-const GITHUB_URL = 'https://Samanway-Koley/viewportlab';
+const GITHUB_URL = 'https://github.com/Samanway-Koley/viewportlab';
 
 const PAGE_META = {
   workspace: {
