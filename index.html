@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#F5F5F4" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#18181B" media="(prefers-color-scheme: dark)" />
+    <title>Viewport Lab — Free Responsive Website Tester</title>
+    <meta
+      name="description"
+      content="Free responsive website tester. Preview any URL at exact mobile, tablet and desktop sizes side by side, with 85 device presets and device-sized pop-out windows."
+    />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+    <meta name="author" content="Viewport Lab" />
+    <meta name="application-name" content="Viewport Lab" />
+    <meta name="apple-mobile-web-app-title" content="Viewport Lab" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <link rel="icon" type="image/png" sizes="32x32" href="./logo.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png" />
+    <link rel="manifest" href="./site.webmanifest" />
+    <link rel="preload" as="image" href="./logo.png" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="./" />
+    <meta property="og:site_name" content="Viewport Lab" />
+    <meta property="og:title" content="Viewport Lab — Free Responsive Website Tester" />
+    <meta
+      property="og:description"
+      content="Test one URL across exact CSS viewports side by side. Free, browser-based, with 85 device presets and private local workspaces."
+    />
+    <meta property="og:image" content="./logo.png" />
+    <meta property="og:image:width" content="1024" />
+    <meta property="og:image:height" content="1024" />
+    <meta property="og:image:alt" content="Viewport Lab logo" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Viewport Lab — Free Responsive Website Tester" />
+    <meta
+      name="twitter:description"
+      content="Preview any website at exact mobile, tablet and desktop sizes side by side. Free and private."
+    />
+    <meta name="twitter:image" content="./logo.png" />
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebApplication",
+            "name": "Viewport Lab",
+            "alternateName": "Viewport Lab Responsive Website Tester",
+            "url": "./",
+            "image": "./logo.png",
+            "description": "A free browser-based responsive website tester for comparing one URL across exact mobile, tablet and desktop CSS viewport sizes side by side. Includes 85 device presets, saved local workspaces and device-sized preview windows.",
+            "applicationCategory": "DeveloperApplication",
+            "applicationSubCategory": "Responsive web design testing",
+            "operatingSystem": "Any modern browser",
+            "browserRequirements": "Requires JavaScript, iframe support and localStorage.",
+            "isAccessibleForFree": true,
+            "inLanguage": "en",
+            "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+            "featureList": [
+              "Side-by-side CSS viewport testing",
+              "85 phone, tablet, laptop, desktop, foldable, wearable and TV presets",
+              "Custom viewport sizes and reusable collections",
+              "Grid, strip, focus and compact preview layouts",
+              "Device-sized pop-out preview windows",
+              "Locally saved workspaces with JSON import and export",
+              "Shareable configuration links",
+              "Light, dark and system themes"
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "name": "Viewport Lab",
+            "url": "./",
+            "description": "Find where your website breaks. Responsive viewport testing in the browser.",
+            "inLanguage": "en"
+          }
+        ]
+      }
+    </script>
+
+    <script>
+      (function () {
+        try {
+          var raw = localStorage.getItem('bpd_v1_preferences');
+          var parsed = raw ? JSON.parse(raw) : null;
+          var pref = (parsed && parsed.data && parsed.data.theme) || (parsed && parsed.theme) || 'system';
+          var resolved =
+            pref === 'dark' || pref === 'light'
+              ? pref
+              : window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches
+                ? 'dark'
+                : 'light';
+          document.documentElement.setAttribute('data-theme', resolved);
+          document.documentElement.setAttribute('data-theme-mode', pref);
+        } catch (e) {
+          document.documentElement.setAttribute('data-theme', 'light');
+        }
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript>
+      <main style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; max-width: 760px; margin: 0 auto; padding: 32px 20px; color: #1C1917; background: #F5F5F4;">
+        <h1>Viewport Lab — Responsive Website Tester</h1>
+        <p>
+          Viewport Lab is a free, browser-based responsive website tester. It shows one URL
+          across exact mobile, tablet and desktop CSS viewport sizes side by side so you can find
+          layout breaks before your visitors do.
+        </p>
+        <h2>What you can test</h2>
+        <ul>
+          <li>85 verified and generic device presets, from 320px phones to 5K and ultrawide monitors</li>
+          <li>Custom CSS viewport widths and heights, plus reusable device collections</li>
+          <li>Grid, strip, focus and compact workspace layouts</li>
+          <li>Device-sized pop-out windows for websites that refuse to be embedded</li>
+          <li>Locally saved workspaces, shareable configuration links and JSON export</li>
+        </ul>
+        <h2>Privacy</h2>
+        <p>
+          No account is required. Tested URLs, viewports and saved workspaces stay in your browser's
+          local storage. The free tool never sends project data to a server.
+        </p>
+        <p>
+          <strong>This tool requires JavaScript.</strong> Enable JavaScript in your browser to open
+          the testing workspace.
+        </p>
+      </main>
+    </noscript>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

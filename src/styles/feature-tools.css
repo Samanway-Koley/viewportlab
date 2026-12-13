@@ -1,0 +1,33 @@
+/* Focus-mode card slots stay mounted while changing layout, preserving iframe state. */
+.preview-card-slot { display: contents; }
+.preview-focus-cards { display: flex; flex-direction: column; gap: 14px; }
+.preview-focus-cards > .preview-card-slot { display: none; }
+.preview-focus-cards .preview-card { width: 100%; }
+.preview-card-slot[aria-hidden="true"] { display: none; }
+.preview-stage { width: 100%; max-width: 100%; box-sizing: border-box; padding-bottom: 30px; overflow: hidden; }
+.preview-scaled-box { max-width: 100%; }
+.device-chassis { position: relative; flex: 0 0 auto; margin: 1px; }
+.device-chassis.chassis-watch { background: linear-gradient(145deg,#5b626c,#171b22 48%,#444b55) !important; box-shadow: 0 6px 18px rgba(0,0,0,.2), inset 0 0 0 2px rgba(255,255,255,.22) !important; }
+.device-chassis.chassis-foldable.fold-open { box-shadow: 0 7px 20px rgba(0,0,0,.24), inset 0 0 0 1px rgba(255,255,255,.3) !important; }
+.device-chassis.chassis-foldable.fold-cover { box-shadow: 0 6px 18px rgba(0,0,0,.2), inset 0 0 0 1px rgba(255,255,255,.3) !important; }
+.finish-silver { background: linear-gradient(145deg,#d9dde4,#7d8490 46%,#b8bdc6) !important; }
+.finish-titanium { background: linear-gradient(145deg,#aeb3bb,#3f444d 45%,#777d87) !important; }
+.finish-space-gray { background: linear-gradient(145deg,#666d78,#20242b 48%,#525964) !important; }
+.device-cutout { position: absolute; z-index: 6; top: 0; left: 50%; transform: translateX(-50%); background: #080a0d; pointer-events: none; }
+.cutout-notch { width: 31%; height: 8px; border-radius: 0 0 8px 8px; }
+.cutout-dynamic-island { width: 24%; height: 9px; top: 2px; border-radius: 9px; }
+.cutout-punch-hole, .cutout-webcam-dot { width: 6px; height: 6px; top: 3px; border-radius: 50%; }
+.cutout-home-button { width: 16px; height: 16px; top: auto; bottom: 1px; border-radius: 50%; box-shadow: inset 0 0 0 1px #77818e; background: transparent; }
+.orientation-landscape .device-cutout.cutout-notch { top: 50%; left: 0; transform: translateY(-50%) rotate(90deg); }
+.orientation-landscape .device-cutout.cutout-dynamic-island { top: 50%; left: 2px; transform: translateY(-50%) rotate(90deg); width: 9px; height: 24%; }
+.orientation-landscape .device-cutout.cutout-punch-hole { top: 50%; left: 3px; transform: translateY(-50%); }
+.orientation-landscape .device-cutout.cutout-home-button { top: 50%; bottom: auto; left: auto; right: 1px; transform: translateY(-50%); }
+.device-side-button { position: absolute; z-index: 7; right: -3px; top: 26%; width: 3px; height: 13%; border-radius: 0 3px 3px 0; background: linear-gradient(90deg,#353b45,#a6adb8); box-shadow: 1px 1px 2px rgba(0,0,0,.35); }
+.orientation-landscape .device-side-button { top: auto; right: 26%; bottom: -3px; width: 13%; height: 3px; border-radius: 0 0 3px 3px; }
+.device-crown { position: absolute; z-index: 8; right: -5px; top: 24%; width: 6px; height: 17%; min-height: 11px; border-radius: 0 4px 4px 0; background: linear-gradient(90deg,#646c77,#bac0c8 55%,#4c535e); box-shadow: 1px 1px 2px rgba(0,0,0,.35); }
+.device-fold-crease { position: absolute; z-index: 5; pointer-events: none; top: 0; bottom: 0; left: 50%; width: 2px; transform: translateX(-50%); background: linear-gradient(90deg,rgba(18,24,33,.08),rgba(255,255,255,.22),rgba(18,24,33,.09)); box-shadow: 0 0 3px rgba(0,0,0,.12); }
+.device-stand { position: absolute; z-index: 0; left: 25%; right: 25%; height: 7px; bottom: -6px; border-radius: 0 0 10px 10px; background: linear-gradient(#888f99,#414751); }
+.stand-laptop { left: -5%; right: -5%; height: 8px; bottom: -8px; border-radius: 0 0 11px 11px; background: linear-gradient(#d5d9df,#737b86 48%,#aeb4bd); box-shadow: 0 3px 4px rgba(0,0,0,.25); }
+.stand-desktop { left: 43%; right: 43%; height: 23px; bottom: -22px; border-radius: 0 0 5px 5px; background: linear-gradient(90deg,#626a75,#b2b8c1 50%,#5c646e); }
+.stand-ultrawide { left: 43%; right: 43%; height: 25px; bottom: -24px; border-radius: 0 0 5px 5px; background: linear-gradient(90deg,#626a75,#b2b8c1 50%,#5c646e); }
+.diagnostic-badge { display: inline-block; align-self: flex-start; margin: 4px 6px; padding: 3px 7px; border-radius: 99px; color: var(--status-warning); background: color-mix(in srgb,var(--status-warning) 12%,var(--card)); border: 1px solid color-mix(in srgb,var(--status-warning) 40%,var(--line)); font-size: 11px; }

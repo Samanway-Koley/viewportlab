@@ -1,0 +1,137 @@
+/* ============================================================
+   DESIGN SYSTEM TOKENS (Phase 1 — README Specification)
+   ============================================================ */
+:root,
+[data-theme='light'] {
+  /* Core spec tokens (exact values from README) */
+  --bg: #F5F5F4;
+  --card: #FFFFFF;
+  --side: #FAFAF9;
+  --ink: #1C1917;
+  --mut: #78716C;
+  --mut-ink: #6F6864; /* accessible text variant of --mut (5.01:1 on canvas) */
+  --line: #E7E5E4;
+  --acc: #FFD500;
+  --onacc: #161200;
+  --accS: #FFF6C2;
+  --accT: #5C4B00;
+  --warn: #C2410C;
+  --warnS: #FFF1E6;
+  --ok: #15803D;
+  --okS: #F0FDF4;
+
+  /* Typography & layout geometry */
+  --font-sans: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif;
+  --font-mono: 'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  /* 4px spacing scale */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-6: 24px;
+
+  /* Radius scale: cards 14, controls/buttons 9–10, chips 6, pills 99 */
+  --radius-card: 14px;
+  --radius-control: 9px;
+  --radius-control-lg: 10px;
+  --radius-control-sm: 6px;
+  --radius-chip: 6px;
+  --radius-pill: 99px;
+
+  --radius-sm: 8px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --radius-xl: 14px;
+
+  /* Shell dimensions */
+  --sidebar-width: 224px;
+  --sidebar-collapsed-width: 64px;
+  --topbar-height: 56px;
+
+  /* Motion */
+  --transition-fast: 150ms cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-slide: 340ms cubic-bezier(0.22, 1, 0.36, 1);
+
+  /* Light elevation: 1px border + very soft shadow */
+  --border-strong: #D6D3D1;
+  --focus-ring-color: #1C1917;
+  --shadow-xs: 0 1px 2px rgba(28, 25, 23, 0.04);
+  --shadow-sm: 0 1px 3px rgba(28, 25, 23, 0.05);
+  --shadow-md: 0 4px 12px rgba(28, 25, 23, 0.07);
+  --shadow-lg: 0 16px 40px rgba(28, 25, 23, 0.14);
+  --shadow-pill: 0 1px 2px rgba(28, 25, 23, 0.06);
+
+  /* Semantic aliases mapped cleanly onto spec tokens */
+  --bg-page: var(--bg);
+  --bg-content: var(--bg);
+  --bg-app: var(--bg);
+  --bg-canvas: var(--bg);
+  --bg-surface: var(--card);
+  --bg-surface-elevated: var(--side);
+  --bg-surface-hover: var(--bg);
+  --bg-input: var(--card);
+  --bg-badge: var(--bg);
+  --bg-track: var(--bg);
+
+  --border-subtle: var(--line);
+  --border-default: var(--line);
+
+  --text-primary: var(--ink);
+  --text-secondary: var(--mut-ink);
+  --text-muted: var(--mut-ink);
+  --text-inverse: var(--card);
+
+  /* Accent: yellow is a fill with near-black text; tinted text uses --accT */
+  --accent-primary: var(--accT);
+  --accent-primary-hover: var(--accT);
+  --accent-primary-soft: var(--accS);
+  --accent-secondary: var(--accT);
+
+  --action-solid: var(--acc);
+  --action-solid-hover: #F5CA00;
+  --action-solid-text: var(--onacc);
+
+  --status-success: var(--ok);
+  --status-success-bg: var(--okS);
+  --status-warning: var(--warn);
+  --status-warning-bg: var(--warnS);
+  --status-error: var(--warn);
+  --status-error-bg: var(--warnS);
+  --status-info: var(--accT);
+  --status-info-bg: var(--accS);
+
+  --scrollbar-thumb: #D6D3D1;
+  --scrollbar-thumb-hover: #A8A29E;
+}
+
+[data-theme='dark'] {
+  /* Core spec tokens (exact values from README) */
+  --bg: #18181B;
+  --card: #222226;
+  --side: #1B1B1F;
+  --ink: #F4F4F5;
+  --mut: #A1A1AA;
+  --mut-ink: #A1A1AA;
+  --line: #34343A;
+  --acc: #FFD500;
+  --onacc: #161200;
+  --accS: #2F2A0B;
+  --accT: #FFE14D;
+  --warn: #FB923C;
+  --warnS: #2E1A0A;
+  --ok: #4ADE80;
+  --okS: #0F2417;
+
+  /* Dark elevation: 1px border only, no drop shadows */
+  --border-strong: #4A4A52;
+  --focus-ring-color: #FFD500;
+  --shadow-xs: none;
+  --shadow-sm: none;
+  --shadow-md: none;
+  --shadow-lg: none;
+  --shadow-pill: none;
+
+  --scrollbar-thumb: #3F3F46;
+  --scrollbar-thumb-hover: #52525B;
+}

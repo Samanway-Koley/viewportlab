@@ -1,0 +1,1736 @@
+[
+  {
+    "id": "apple-homeview-2026",
+    "title": "Apple HomeView",
+    "category": "tablet",
+    "width": 676,
+    "height": 800,
+    "screen": {
+      "x": 47,
+      "y": 47,
+      "width": 581,
+      "height": 581,
+      "radius": 22
+    },
+    "aspect": 0.998279,
+    "asset": "./apple-homeview-2026.png",
+    "source": "https://www.webmobilefirst.com/mockups/apple-homeview-2026/"
+  },
+  {
+    "id": "apple-imac-24-inch-2021",
+    "title": "iMac 24\"",
+    "category": "desktop",
+    "width": 800,
+    "height": 721,
+    "screen": {
+      "x": 21,
+      "y": 21,
+      "width": 758,
+      "height": 426,
+      "radius": 0
+    },
+    "aspect": 1.78673,
+    "asset": "./apple-imac-24-inch-2021.png",
+    "source": "https://www.webmobilefirst.com/mockups/apple-imac-24-inch-2021/"
+  },
+  {
+    "id": "apple-ipad-11-2025",
+    "title": "Apple iPad A16 11\"",
+    "category": "tablet",
+    "width": 577,
+    "height": 800,
+    "screen": {
+      "x": 35,
+      "y": 38,
+      "width": 505,
+      "height": 726,
+      "radius": 1
+    },
+    "aspect": 0.695172,
+    "asset": "./apple-ipad-11-2025.png",
+    "source": "https://www.webmobilefirst.com/mockups/apple-ipad-11-2025/"
+  },
+  {
+    "id": "apple-ipad-air-4",
+    "title": "Apple iPad Air 4",
+    "category": "tablet",
+    "width": 577,
+    "height": 800,
+    "screen": {
+      "x": 34,
+      "y": 36,
+      "width": 507,
+      "height": 729,
+      "radius": 0
+    },
+    "aspect": 0.696011,
+    "asset": "./apple-ipad-air-4.png",
+    "source": "https://www.webmobilefirst.com/mockups/apple-ipad-air-4/"
+  },
+  {
+    "id": "apple-ipad-mini",
+    "title": "Apple iPad Mini (6th Gen)",
+    "category": "tablet",
+    "width": 530,
+    "height": 800,
+    "screen": {
+      "x": 30,
+      "y": 86,
+      "width": 470,
+      "height": 628,
+      "radius": 0
+    },
+    "aspect": 0.749196,
+    "asset": "./apple-ipad-mini.png",
+    "source": "https://www.webmobilefirst.com/mockups/apple-ipad-mini/"
+  },
+  {
+    "id": "apple-ipad-pro-11-2018",
+    "title": "Apple iPad PRO 11\" (3rd Gen)",
+    "category": "tablet",
+    "width": 578,
+    "height": 800,
+    "screen": {
+      "x": 30,
+      "y": 32,
+      "width": 516,
+      "height": 738,
+      "radius": 0
+    },
+    "aspect": 0.699728,
+    "asset": "./apple-ipad-pro-11-2018.png",
+    "source": "https://www.webmobilefirst.com/mockups/apple-ipad-pro-11-2018/"
+  },
+  {
+    "id": "apple-ipad-pro-13-2026",
+    "title": "Apple iPad Pro 13\"",
+    "category": "tablet",
+    "width": 613,
+    "height": 800,
+    "screen": {
+      "x": 26,
+      "y": 27,
+      "width": 560,
+      "height": 747,
+      "radius": 0
+    },
+    "aspect": 0.749665,
+    "asset": "./apple-ipad-pro-13-2026.png",
+    "source": "https://www.webmobilefirst.com/mockups/apple-ipad-pro-13-2026/"
+  },
+  {
+    "id": "apple-iphone-11",
+    "title": "Apple iPhone 11",
+    "category": "phone",
+    "width": 405,
+    "height": 800,
+    "screen": {
+      "x": 31,
+      "y": 30,
+      "width": 341,
+      "height": 740,
+      "radius": 7
+    },
+    "aspect": 0.460811,
+    "asset": "./apple-iphone-11.png",
+    "source": "https://www.webmobilefirst.com/mockups/apple-iphone-11/"
+  },
+  {
+    "id": "apple-iphone-11-pro",
+    "title": "Apple iPhone 11 Pro",
+    "category": "phone",
+    "width": 396,
+    "height": 800,
+    "screen": {
+      "x": 27,
+      "y": 24,
+      "width": 342,
+      "height": 741,
+      "radius": 7
+    },
+    "aspect": 0.461538,
+    "asset": "./apple-iphone-11-pro.png",
+    "source": "https://www.webmobilefirst.com/mockups/apple-iphone-11-pro/"
+  },
+  {
+    "id": "apple-iphone-11-pro-max",
+    "title": "Apple iPhone 11 Pro Max",
+    "category": "phone",
+    "width": 397,
+    "height": 800,
+    "screen": {
+      "x": 25,
+      "y": 23,
+      "width": 348,
+      "height": 755,
+      "radius": 6
+    },
+    "aspect": 0.461538,
+    "asset": "./apple-iphone-11-pro-max.png",
+    "source": "https://www.webmobilefirst.com/mockups/apple-iphone-11-pro-max/"
+  },
+  {
+    "id": "apple-iphone-12",
+    "title": "Apple iPhone 12",
+    "category": "phone",
+    "width": 396,
+    "height": 800,
+    "screen": {
+      "x": 22,
+      "y": 20,
+      "width": 352,
+      "height": 761,
+      "radius": 9
+    },
+    "aspect": 0.460526,
+    "asset": "./apple-iphone-12.png",
+    "source": "https://www.webmobilefirst.com/mockups/apple-iphone-12/"
+  },
+  {
+    "id": "apple-iphone-12-mini",
+    "title": "Apple iPhone 12 Mini",
+    "category": "phone",
+    "width": 397,
+    "height": 800,
+    "screen": {
+      "x": 23,
+      "y": 20,
+      "width": 350,
+      "height": 760,
+      "radius": 10
+    },
+    "aspect": 0.460526,
+    "asset": "./apple-iphone-12-mini.png",
+    "source": "https://www.webmobilefirst.com/mockups/apple-iphone-12-mini/"
+  },
+  {
+    "id": "apple-iphone-12-pro",
+    "title": "Apple iPhone 12 Pro",
+    "category": "phone",
+    "width": 396,
+    "height": 800,
+    "screen": {
+      "x": 22,
+      "y": 20,
+      "width": 352,
+      "height": 761,
+      "radius": 9
+    },
+    "aspect": 0.460526,
+    "asset": "./apple-iphone-12-pro.png",
+    "source": "https://www.webmobilefirst.com/mockups/apple-iphone-12-pro/"
+  },
+  {
+    "id": "apple-iphone-12-pro-max",
+    "title": "Apple iPhone 12 Pro Max",
+    "category": "phone",
+    "width": 395,
+    "height": 800,
+    "screen": {
+      "x": 21,
+      "y": 18,
+      "width": 353,
+      "height": 764,
+      "radius": 11
+    },
+    "aspect": 0.462042,
+    "asset": "./apple-iphone-12-pro-max.png",
+    "source": "https://www.webmobilefirst.com/mockups/apple-iphone-12-pro-max/"
+  },
+  {
+    "id": "apple-iphone-13-2021",
+    "title": "Apple iPhone 13",
+    "category": "phone",
+    "width": 397,
+    "height": 800,
+    "screen": {
+      "x": 24,
+      "y": 21,
+      "width": 350,
+      "height": 758,
+      "radius": 10
+    },
+    "aspect": 0.461741,
+    "asset": "./apple-iphone-13-2021.png",
+    "source": "https://www.webmobilefirst.com/mockups/apple-iphone-13-2021/"
+  },
+  {
+    "id": "apple-iphone-13-mini-2021",
+    "title": "Apple iPhone 13 Mini",
+    "category": "phone",
+    "width": 397,
+    "height": 800,
+    "screen": {
+      "x": 23,
+      "y": 19,
+      "width": 352,
+      "height": 762,
+      "radius": 11
+    },
+    "aspect": 0.462549,
+    "asset": "./apple-iphone-13-mini-2021.png",
+    "source": "https://www.webmobilefirst.com/mockups/apple-iphone-13-mini-2021/"
+  },
+  {
+    "id": "apple-iphone-13-pro-2021",
+    "title": "Apple iPhone 13 PRO",
+    "category": "phone",
+    "width": 394,
+    "height": 800,
+    "screen": {
+      "x": 22,
+      "y": 17,
+      "width": 353,
+      "height": 766,
+      "radius": 13
+    },
+    "aspect": 0.461438,
+    "asset": "./apple-iphone-13-pro-2021.png",
+    "source": "https://www.webmobilefirst.com/mockups/apple-iphone-13-pro-2021/"
+  },
+  {
+    "id": "apple-iphone-13-pro-max-2021",
+    "title": "Apple iPhone 13 PRO MAX",
+    "category": "phone",
+    "width": 397,
+    "height": 800,
+    "screen": {
+      "x": 24,
+      "y": 21,
+      "width": 350,
+      "height": 758,
+      "radius": 10
+    },
+    "aspect": 0.461741,
+    "asset": "./apple-iphone-13-pro-max-2021.png",
+    "source": "https://www.webmobilefirst.com/mockups/apple-iphone-13-pro-max-2021/"
+  },
+  {
+    "id": "apple-iphone-14-2022",
+    "title": "Apple iPhone 14",
+    "category": "phone",
+    "width": 393,
+    "height": 800,
+    "screen": {
+      "x": 21,
+      "y": 19,
+      "width": 352,
+      "height": 761,
+      "radius": 10
+    },
+    "aspect": 0.460526,
+    "asset": "./apple-iphone-14-2022.png",
+    "source": "https://www.webmobilefirst.com/mockups/apple-iphone-14-2022/"
+  },
+  {
+    "id": "apple-iphone-14-max-2022",
+    "title": "Apple iPhone 14 Plus",
+    "category": "phone",
+    "width": 395,
+    "height": 800,
+    "screen": {
+      "x": 22,
+      "y": 19,
+      "width": 353,
+      "height": 763,
+      "radius": 12
+    },
+    "aspect": 0.461337,
+    "asset": "./apple-iphone-14-max-2022.png",
+    "source": "https://www.webmobilefirst.com/mockups/apple-iphone-14-max-2022/"
+  },
+  {
+    "id": "apple-iphone-14-pro-2022",
+    "title": "Apple iPhone 14 PRO",
+    "category": "phone",
+    "width": 393,
+    "height": 800,
+    "screen": {
+      "x": 22,
+      "y": 20,
+      "width": 350,
+      "height": 760,
+      "radius": 14
+    },
+    "aspect": 0.460526,
+    "asset": "./apple-iphone-14-pro-2022.png",
+    "source": "https://www.webmobilefirst.com/mockups/apple-iphone-14-pro-2022/"
+  },
+  {
+    "id": "apple-iphone-14-pro-max-2022",
+    "title": "Apple iPhone 14 PRO MAX",
+    "category": "phone",
+    "width": 393,
+    "height": 800,
+    "screen": {
+      "x": 22,
+      "y": 20,
+      "width": 350,
+      "height": 761,
+      "radius": 14
+    },
+    "aspect": 0.459921,
+    "asset": "./apple-iphone-14-pro-max-2022.png",
+    "source": "https://www.webmobilefirst.com/mockups/apple-iphone-14-pro-max-2022/"
+  },
+  {
+    "id": "apple-iphone-15-2023",
+    "title": "Apple iPhone 15",
+    "category": "phone",
+    "width": 392,
+    "height": 800,
+    "screen": {
+      "x": 20,
+      "y": 16,
+      "width": 353,
+      "height": 768,
+      "radius": 11
+    },
+    "aspect": 0.459635,
+    "asset": "./apple-iphone-15-2023.png",
+    "source": "https://www.webmobilefirst.com/mockups/apple-iphone-15-2023/"
+  },
+  {
+    "id": "apple-iphone-15-plus-2023",
+    "title": "Apple iPhone 15 Plus",
+    "category": "phone",
+    "width": 392,
+    "height": 800,
+    "screen": {
+      "x": 19,
+      "y": 16,
+      "width": 355,
+      "height": 768,
+      "radius": 13
+    },
+    "aspect": 0.460938,
+    "asset": "./apple-iphone-15-plus-2023.png",
+    "source": "https://www.webmobilefirst.com/mockups/apple-iphone-15-plus-2023/"
+  },
+  {
+    "id": "apple-iphone-15-pro-2023",
+    "title": "Apple iPhone 15 PRO",
+    "category": "phone",
+    "width": 391,
+    "height": 800,
+    "screen": {
+      "x": 19,
+      "y": 15,
+      "width": 354,
+      "height": 770,
+      "radius": 15
+    },
+    "aspect": 0.45974,
+    "asset": "./apple-iphone-15-pro-2023.png",
+    "source": "https://www.webmobilefirst.com/mockups/apple-iphone-15-pro-2023/"
+  },
+  {
+    "id": "apple-iphone-15-pro-max-2023",
+    "title": "Apple iPhone 15 PRO MAX",
+    "category": "phone",
+    "width": 390,
+    "height": 800,
+    "screen": {
+      "x": 16,
+      "y": 14,
+      "width": 357,
+      "height": 773,
+      "radius": 14
+    },
+    "aspect": 0.460543,
+    "asset": "./apple-iphone-15-pro-max-2023.png",
+    "source": "https://www.webmobilefirst.com/mockups/apple-iphone-15-pro-max-2023/"
+  },
+  {
+    "id": "apple-iphone-16-2024",
+    "title": "Apple iPhone 16",
+    "category": "phone",
+    "width": 393,
+    "height": 800,
+    "screen": {
+      "x": 21,
+      "y": 19,
+      "width": 350,
+      "height": 761,
+      "radius": 14
+    },
+    "aspect": 0.458607,
+    "asset": "./apple-iphone-16-2024.png",
+    "source": "https://www.webmobilefirst.com/mockups/apple-iphone-16-2024/"
+  },
+  {
+    "id": "apple-iphone-16-plus-2024",
+    "title": "Apple iPhone 16 Plus",
+    "category": "phone",
+    "width": 394,
+    "height": 800,
+    "screen": {
+      "x": 22,
+      "y": 19,
+      "width": 350,
+      "height": 761,
+      "radius": 15
+    },
+    "aspect": 0.459921,
+    "asset": "./apple-iphone-16-plus-2024.png",
+    "source": "https://www.webmobilefirst.com/mockups/apple-iphone-16-plus-2024/"
+  },
+  {
+    "id": "apple-iphone-16-pro-max-2024",
+    "title": "Apple iPhone 16 PRO MAX",
+    "category": "phone",
+    "width": 388,
+    "height": 800,
+    "screen": {
+      "x": 18,
+      "y": 15,
+      "width": 353,
+      "height": 771,
+      "radius": 17
+    },
+    "aspect": 0.457847,
+    "asset": "./apple-iphone-16-pro-max-2024.png",
+    "source": "https://www.webmobilefirst.com/mockups/apple-iphone-16-pro-max-2024/"
+  },
+  {
+    "id": "apple-iphone-17-2025",
+    "title": "Apple iPhone 17",
+    "category": "phone",
+    "width": 388,
+    "height": 800,
+    "screen": {
+      "x": 17,
+      "y": 14,
+      "width": 354,
+      "height": 772,
+      "radius": 17
+    },
+    "aspect": 0.458549,
+    "asset": "./apple-iphone-17-2025.png",
+    "source": "https://www.webmobilefirst.com/mockups/apple-iphone-17-2025/"
+  },
+  {
+    "id": "apple-iphone-17-pro-2025",
+    "title": "Apple iPhone 17 PRO",
+    "category": "phone",
+    "width": 389,
+    "height": 800,
+    "screen": {
+      "x": 17,
+      "y": 14,
+      "width": 355,
+      "height": 772,
+      "radius": 18
+    },
+    "aspect": 0.458549,
+    "asset": "./apple-iphone-17-pro-2025.png",
+    "source": "https://www.webmobilefirst.com/mockups/apple-iphone-17-pro-2025/"
+  },
+  {
+    "id": "apple-iphone-17-pro-max-2025",
+    "title": "Apple iPhone 17 PRO MAX",
+    "category": "phone",
+    "width": 389,
+    "height": 800,
+    "screen": {
+      "x": 17,
+      "y": 14,
+      "width": 355,
+      "height": 772,
+      "radius": 18
+    },
+    "aspect": 0.458549,
+    "asset": "./apple-iphone-17-pro-max-2025.png",
+    "source": "https://www.webmobilefirst.com/mockups/apple-iphone-17-pro-max-2025/"
+  },
+  {
+    "id": "apple-iphone-18-pro-2026",
+    "title": "Apple iPhone 18 PRO",
+    "category": "phone",
+    "width": 389,
+    "height": 800,
+    "screen": {
+      "x": 17,
+      "y": 14,
+      "width": 355,
+      "height": 772,
+      "radius": 18
+    },
+    "aspect": 0.458549,
+    "asset": "./apple-iphone-18-pro-2026.png",
+    "source": "https://www.webmobilefirst.com/mockups/apple-iphone-18-pro-2026/"
+  },
+  {
+    "id": "apple-iphone-18-pro-max-2026",
+    "title": "Apple iPhone 18 PRO MAX",
+    "category": "phone",
+    "width": 389,
+    "height": 800,
+    "screen": {
+      "x": 17,
+      "y": 14,
+      "width": 355,
+      "height": 772,
+      "radius": 18
+    },
+    "aspect": 0.458549,
+    "asset": "./apple-iphone-18-pro-max-2026.png",
+    "source": "https://www.webmobilefirst.com/mockups/apple-iphone-18-pro-max-2026/"
+  },
+  {
+    "id": "apple-iphone-5",
+    "title": "Apple iPhone 5",
+    "category": "phone",
+    "width": 378,
+    "height": 800,
+    "screen": {
+      "x": 32,
+      "y": 117,
+      "width": 319,
+      "height": 567,
+      "radius": 0
+    },
+    "aspect": 0.557726,
+    "asset": "./apple-iphone-5.png",
+    "source": "https://www.webmobilefirst.com/mockups/apple-iphone-5/"
+  },
+  {
+    "id": "apple-iphone-air-2025",
+    "title": "Apple iPhone Air",
+    "category": "phone",
+    "width": 388,
+    "height": 800,
+    "screen": {
+      "x": 16,
+      "y": 13,
+      "width": 356,
+      "height": 775,
+      "radius": 17
+    },
+    "aspect": 0.459948,
+    "asset": "./apple-iphone-air-2025.png",
+    "source": "https://www.webmobilefirst.com/mockups/apple-iphone-air-2025/"
+  },
+  {
+    "id": "apple-iphone-duo-folded-2026",
+    "title": "Apple iPhone Duo folded",
+    "category": "foldable",
+    "width": 573,
+    "height": 800,
+    "screen": {
+      "x": 31,
+      "y": 23,
+      "width": 521,
+      "height": 759,
+      "radius": 6
+    },
+    "aspect": 0.68643,
+    "asset": "./apple-iphone-duo-folded-2026.png",
+    "source": "https://www.webmobilefirst.com/mockups/apple-iphone-duo-folded-2026/"
+  },
+  {
+    "id": "apple-iphone-duo-unfolded-2026",
+    "title": "Apple iPhone Duo unfolded",
+    "category": "foldable",
+    "width": 800,
+    "height": 575,
+    "screen": {
+      "x": 17,
+      "y": 20,
+      "width": 764,
+      "height": 537,
+      "radius": 2
+    },
+    "aspect": 1.420857,
+    "asset": "./apple-iphone-duo-unfolded-2026.png",
+    "source": "https://www.webmobilefirst.com/mockups/apple-iphone-duo-unfolded-2026/"
+  },
+  {
+    "id": "apple-iphone-se",
+    "title": "Apple iPhone SE",
+    "category": "phone",
+    "width": 394,
+    "height": 800,
+    "screen": {
+      "x": 28,
+      "y": 99,
+      "width": 338,
+      "height": 600,
+      "radius": 0
+    },
+    "aspect": 0.560403,
+    "asset": "./apple-iphone-se.png",
+    "source": "https://www.webmobilefirst.com/mockups/apple-iphone-se/"
+  },
+  {
+    "id": "apple-iphone-x",
+    "title": "Apple iPhone X",
+    "category": "phone",
+    "width": 399,
+    "height": 800,
+    "screen": {
+      "x": 26,
+      "y": 23,
+      "width": 347,
+      "height": 754,
+      "radius": 8
+    },
+    "aspect": 0.460212,
+    "asset": "./apple-iphone-x.png",
+    "source": "https://www.webmobilefirst.com/mockups/apple-iphone-x/"
+  },
+  {
+    "id": "apple-iphone-xr",
+    "title": "Apple iPhone XR",
+    "category": "phone",
+    "width": 405,
+    "height": 800,
+    "screen": {
+      "x": 32,
+      "y": 30,
+      "width": 341,
+      "height": 740,
+      "radius": 7
+    },
+    "aspect": 0.460811,
+    "asset": "./apple-iphone-xr.png",
+    "source": "https://www.webmobilefirst.com/mockups/apple-iphone-xr/"
+  },
+  {
+    "id": "apple-macbook-air-m5-13-inches-2026",
+    "title": "Apple MacBook Air M5 13\"",
+    "category": "laptop",
+    "width": 800,
+    "height": 485,
+    "screen": {
+      "x": 82,
+      "y": 16,
+      "width": 637,
+      "height": 414,
+      "radius": 1
+    },
+    "aspect": 1.538647,
+    "asset": "./apple-macbook-air-m5-13-inches-2026.png",
+    "source": "https://www.webmobilefirst.com/mockups/apple-macbook-air-m5-13-inches-2026/"
+  },
+  {
+    "id": "apple-macbook-neo-2026",
+    "title": "Apple MacBook Neo 13\"",
+    "category": "laptop",
+    "width": 800,
+    "height": 488,
+    "screen": {
+      "x": 79,
+      "y": 22,
+      "width": 642,
+      "height": 402,
+      "radius": 0
+    },
+    "aspect": 1.6,
+    "asset": "./apple-macbook-neo-2026.png",
+    "source": "https://www.webmobilefirst.com/mockups/apple-macbook-neo-2026/"
+  },
+  {
+    "id": "apple-macbook-pro-16-2021",
+    "title": "Apple MacBook Pro M1 16\"",
+    "category": "laptop",
+    "width": 800,
+    "height": 489,
+    "screen": {
+      "x": 75,
+      "y": 19,
+      "width": 650,
+      "height": 420,
+      "radius": 0
+    },
+    "aspect": 1.552885,
+    "asset": "./apple-macbook-pro-16-2021.png",
+    "source": "https://www.webmobilefirst.com/mockups/apple-macbook-pro-16-2021/"
+  },
+  {
+    "id": "apple-macbook-pro-m5-touch-16-inches-2026",
+    "title": "Apple MacBook Pro M5 16\"",
+    "category": "laptop",
+    "width": 800,
+    "height": 484,
+    "screen": {
+      "x": 69,
+      "y": 10,
+      "width": 662,
+      "height": 431,
+      "radius": 0
+    },
+    "aspect": 1.543124,
+    "asset": "./apple-macbook-pro-m5-touch-16-inches-2026.png",
+    "source": "https://www.webmobilefirst.com/mockups/apple-macbook-pro-m5-touch-16-inches-2026/"
+  },
+  {
+    "id": "apple-studio-display-27-inches-2026",
+    "title": "Apple Studio Display 27\"",
+    "category": "desktop",
+    "width": 800,
+    "height": 611,
+    "screen": {
+      "x": 14,
+      "y": 15,
+      "width": 772,
+      "height": 433,
+      "radius": 0
+    },
+    "aspect": 1.792541,
+    "asset": "./apple-studio-display-27-inches-2026.png",
+    "source": "https://www.webmobilefirst.com/mockups/apple-studio-display-27-inches-2026/"
+  },
+  {
+    "id": "apple-watch-serie-6",
+    "title": "Apple Watch Series 6 (40mm)",
+    "category": "watch",
+    "width": 464,
+    "height": 800,
+    "screen": {
+      "x": 56,
+      "y": 199,
+      "width": 333,
+      "height": 405,
+      "radius": 23
+    },
+    "aspect": 0.822222,
+    "asset": "./apple-watch-serie-6.png",
+    "source": "https://www.webmobilefirst.com/mockups/apple-watch-serie-6/"
+  },
+  {
+    "id": "dell-22-inch-pc-monitor",
+    "title": "Dell E2222H 22\"",
+    "category": "desktop",
+    "width": 800,
+    "height": 644,
+    "screen": {
+      "x": 11,
+      "y": 11,
+      "width": 778,
+      "height": 437,
+      "radius": 0
+    },
+    "aspect": 1.777011,
+    "asset": "./dell-22-inch-pc-monitor.png",
+    "source": "https://www.webmobilefirst.com/mockups/dell-22-inch-pc-monitor/"
+  },
+  {
+    "id": "dell-latitude-14-3420",
+    "title": "Dell Latitude 3420 14\"",
+    "category": "laptop",
+    "width": 800,
+    "height": 548,
+    "screen": {
+      "x": 78,
+      "y": 37,
+      "width": 644,
+      "height": 361,
+      "radius": 0
+    },
+    "aspect": 1.789916,
+    "asset": "./dell-latitude-14-3420.png",
+    "source": "https://www.webmobilefirst.com/mockups/dell-latitude-14-3420/"
+  },
+  {
+    "id": "google-pixel-10-2026",
+    "title": "Google Pixel 10",
+    "category": "phone",
+    "width": 379,
+    "height": 800,
+    "screen": {
+      "x": 19,
+      "y": 20,
+      "width": 339,
+      "height": 761,
+      "radius": 14
+    },
+    "aspect": 0.445466,
+    "asset": "./google-pixel-10-2026.png",
+    "source": "https://www.webmobilefirst.com/mockups/google-pixel-10-2026/"
+  },
+  {
+    "id": "google-pixel-10-pro-2026",
+    "title": "Google Pixel 10 PRO",
+    "category": "phone",
+    "width": 380,
+    "height": 800,
+    "screen": {
+      "x": 16,
+      "y": 15,
+      "width": 345,
+      "height": 769,
+      "radius": 13
+    },
+    "aspect": 0.448635,
+    "asset": "./google-pixel-10-pro-2026.png",
+    "source": "https://www.webmobilefirst.com/mockups/google-pixel-10-pro-2026/"
+  },
+  {
+    "id": "google-pixel-10-pro-fold-2026",
+    "title": "Pixel 10 PRO Fold folded",
+    "category": "foldable",
+    "width": 395,
+    "height": 800,
+    "screen": {
+      "x": 26,
+      "y": 22,
+      "width": 346,
+      "height": 756,
+      "radius": 13
+    },
+    "aspect": 0.456349,
+    "asset": "./google-pixel-10-pro-fold-2026.png",
+    "source": "https://www.webmobilefirst.com/mockups/google-pixel-10-pro-fold-2026/"
+  },
+  {
+    "id": "google-pixel-11-pro-2026",
+    "title": "Google Pixel 11 PRO",
+    "category": "phone",
+    "width": 379,
+    "height": 800,
+    "screen": {
+      "x": 16,
+      "y": 16,
+      "width": 344,
+      "height": 768,
+      "radius": 13
+    },
+    "aspect": 0.447781,
+    "asset": "./google-pixel-11-pro-2026.png",
+    "source": "https://www.webmobilefirst.com/mockups/google-pixel-11-pro-2026/"
+  },
+  {
+    "id": "google-pixel-11-pro-xl-2026",
+    "title": "Google Pixel 11 Pro XL",
+    "category": "phone",
+    "width": 377,
+    "height": 800,
+    "screen": {
+      "x": 15,
+      "y": 15,
+      "width": 344,
+      "height": 766,
+      "radius": 13
+    },
+    "aspect": 0.449086,
+    "asset": "./google-pixel-11-pro-xl-2026.png",
+    "source": "https://www.webmobilefirst.com/mockups/google-pixel-11-pro-xl-2026/"
+  },
+  {
+    "id": "google-pixel-5",
+    "title": "Google Pixel 5",
+    "category": "phone",
+    "width": 392,
+    "height": 800,
+    "screen": {
+      "x": 19,
+      "y": 19,
+      "width": 351,
+      "height": 762,
+      "radius": 6
+    },
+    "aspect": 0.46063,
+    "asset": "./google-pixel-5.png",
+    "source": "https://www.webmobilefirst.com/mockups/google-pixel-5/"
+  },
+  {
+    "id": "google-pixel-6-pro",
+    "title": "Google Pixel 6 PRO",
+    "category": "phone",
+    "width": 368,
+    "height": 800,
+    "screen": {
+      "x": 10,
+      "y": 18,
+      "width": 347,
+      "height": 752,
+      "radius": 0
+    },
+    "aspect": 0.461436,
+    "asset": "./google-pixel-6-pro.png",
+    "source": "https://www.webmobilefirst.com/mockups/google-pixel-6-pro/"
+  },
+  {
+    "id": "google-pixel-8-2024",
+    "title": "Google Pixel 8",
+    "category": "phone",
+    "width": 380,
+    "height": 800,
+    "screen": {
+      "x": 17,
+      "y": 17,
+      "width": 342,
+      "height": 762,
+      "radius": 6
+    },
+    "aspect": 0.448819,
+    "asset": "./google-pixel-8-2024.png",
+    "source": "https://www.webmobilefirst.com/mockups/google-pixel-8-2024/"
+  },
+  {
+    "id": "honor-600-pro-2026",
+    "title": "Honor 600 Pro",
+    "category": "phone",
+    "width": 386,
+    "height": 800,
+    "screen": {
+      "x": 12,
+      "y": 12,
+      "width": 359,
+      "height": 776,
+      "radius": 17
+    },
+    "aspect": 0.462532,
+    "asset": "./honor-600-pro-2026.png",
+    "source": "https://www.webmobilefirst.com/mockups/honor-600-pro-2026/"
+  },
+  {
+    "id": "hp-chromebook-14-inch-laptop-2026-14a-nm0005nfx",
+    "title": "HP Chromebook 14a 14\"",
+    "category": "laptop",
+    "width": 800,
+    "height": 621,
+    "screen": {
+      "x": 78,
+      "y": 25,
+      "width": 645,
+      "height": 362,
+      "radius": 0
+    },
+    "aspect": 1.790503,
+    "asset": "./hp-chromebook-14-inch-laptop-2026-14a-nm0005nfx.png",
+    "source": "https://www.webmobilefirst.com/mockups/hp-chromebook-14-inch-laptop-2026-14a-nm0005nfx/"
+  },
+  {
+    "id": "hp-omnibook-5-laptopai-14-inches-2026",
+    "title": "HP OmniBook 5 14\"",
+    "category": "laptop",
+    "width": 800,
+    "height": 658,
+    "screen": {
+      "x": 73,
+      "y": 15,
+      "width": 655,
+      "height": 409,
+      "radius": 0
+    },
+    "aspect": 1.611386,
+    "asset": "./hp-omnibook-5-laptopai-14-inches-2026.png",
+    "source": "https://www.webmobilefirst.com/mockups/hp-omnibook-5-laptopai-14-inches-2026/"
+  },
+  {
+    "id": "huawei-p30-pro",
+    "title": "Huawei P30 PRO",
+    "category": "phone",
+    "width": 371,
+    "height": 800,
+    "screen": {
+      "x": 8,
+      "y": 14,
+      "width": 352,
+      "height": 763,
+      "radius": 4
+    },
+    "aspect": 0.461337,
+    "asset": "./huawei-p30-pro.png",
+    "source": "https://www.webmobilefirst.com/mockups/huawei-p30-pro/"
+  },
+  {
+    "id": "infinix-hot-70-2026",
+    "title": "Infinix Hot 70",
+    "category": "phone",
+    "width": 379,
+    "height": 800,
+    "screen": {
+      "x": 18,
+      "y": 21,
+      "width": 341,
+      "height": 750,
+      "radius": 8
+    },
+    "aspect": 0.455274,
+    "asset": "./infinix-hot-70-2026.png",
+    "source": "https://www.webmobilefirst.com/mockups/infinix-hot-70-2026/"
+  },
+  {
+    "id": "lenovo-thinkpad-p14s-gen-6-14-inch-laptop-2025",
+    "title": "Lenovo ThinkPad P14s Gen 6 14\"",
+    "category": "laptop",
+    "width": 800,
+    "height": 714,
+    "screen": {
+      "x": 89,
+      "y": 29,
+      "width": 623,
+      "height": 389,
+      "radius": 1
+    },
+    "aspect": 1.596401,
+    "asset": "./lenovo-thinkpad-p14s-gen-6-14-inch-laptop-2025.png",
+    "source": "https://www.webmobilefirst.com/mockups/lenovo-thinkpad-p14s-gen-6-14-inch-laptop-2025/"
+  },
+  {
+    "id": "macbook-air",
+    "title": "Apple MacBook Air 2020 13\"",
+    "category": "laptop",
+    "width": 800,
+    "height": 460,
+    "screen": {
+      "x": 89,
+      "y": 27,
+      "width": 621,
+      "height": 387,
+      "radius": 0
+    },
+    "aspect": 1.610966,
+    "asset": "./macbook-air.png",
+    "source": "https://www.webmobilefirst.com/mockups/macbook-air/"
+  },
+  {
+    "id": "microsoft-surface-duo",
+    "title": "Microsoft Surface Duo",
+    "category": "foldable",
+    "width": 800,
+    "height": 633,
+    "screen": {
+      "x": 412,
+      "y": 63,
+      "width": 370,
+      "height": 484,
+      "radius": 0
+    },
+    "aspect": 0.764092,
+    "asset": "./microsoft-surface-duo.png",
+    "source": "https://www.webmobilefirst.com/mockups/microsoft-surface-duo/"
+  },
+  {
+    "id": "motorola-moto-g87-2026",
+    "title": "Motorola Moto G87",
+    "category": "phone",
+    "width": 381,
+    "height": 800,
+    "screen": {
+      "x": 12,
+      "y": 16,
+      "width": 353,
+      "height": 770,
+      "radius": 15
+    },
+    "aspect": 0.458442,
+    "asset": "./motorola-moto-g87-2026.png",
+    "source": "https://www.webmobilefirst.com/mockups/motorola-moto-g87-2026/"
+  },
+  {
+    "id": "motorola-razr-70-ultra-2026",
+    "title": "Motorola Razr 70 Ultra",
+    "category": "foldable",
+    "width": 352,
+    "height": 800,
+    "screen": {
+      "x": 22,
+      "y": 22,
+      "width": 308,
+      "height": 756,
+      "radius": 4
+    },
+    "aspect": 0.407407,
+    "asset": "./motorola-razr-70-ultra-2026.png",
+    "source": "https://www.webmobilefirst.com/mockups/motorola-razr-70-ultra-2026/"
+  },
+  {
+    "id": "non-branded-android-smartphone",
+    "title": "Generic device on Android",
+    "category": "phone",
+    "width": 380,
+    "height": 800,
+    "screen": {
+      "x": 17,
+      "y": 18,
+      "width": 343,
+      "height": 764,
+      "radius": 4
+    },
+    "aspect": 0.448953,
+    "asset": "./non-branded-android-smartphone.png",
+    "source": "https://www.webmobilefirst.com/mockups/non-branded-android-smartphone/"
+  },
+  {
+    "id": "oneplus-nord-2",
+    "title": "OnePlus Nord 2",
+    "category": "phone",
+    "width": 369,
+    "height": 800,
+    "screen": {
+      "x": 17,
+      "y": 18,
+      "width": 338,
+      "height": 752,
+      "radius": 6
+    },
+    "aspect": 0.449468,
+    "asset": "./oneplus-nord-2.png",
+    "source": "https://www.webmobilefirst.com/mockups/oneplus-nord-2/"
+  },
+  {
+    "id": "oppo-find-x3-pro",
+    "title": "OPPO Find X3 PRO",
+    "category": "phone",
+    "width": 360,
+    "height": 800,
+    "screen": {
+      "x": 10,
+      "y": 19,
+      "width": 340,
+      "height": 761,
+      "radius": 6
+    },
+    "aspect": 0.447958,
+    "asset": "./oppo-find-x3-pro.png",
+    "source": "https://www.webmobilefirst.com/mockups/oppo-find-x3-pro/"
+  },
+  {
+    "id": "samsung-galaxy-a12-2021",
+    "title": "Samsung Galaxy A12",
+    "category": "phone",
+    "width": 370,
+    "height": 800,
+    "screen": {
+      "x": 16,
+      "y": 19,
+      "width": 335,
+      "height": 744,
+      "radius": 6
+    },
+    "aspect": 0.448925,
+    "asset": "./samsung-galaxy-a12-2021.png",
+    "source": "https://www.webmobilefirst.com/mockups/samsung-galaxy-a12-2021/"
+  },
+  {
+    "id": "samsung-galaxy-a17-2025",
+    "title": "Samsung Galaxy A17",
+    "category": "phone",
+    "width": 384,
+    "height": 800,
+    "screen": {
+      "x": 18,
+      "y": 19,
+      "width": 344,
+      "height": 745,
+      "radius": 7
+    },
+    "aspect": 0.461745,
+    "asset": "./samsung-galaxy-a17-2025.png",
+    "source": "https://www.webmobilefirst.com/mockups/samsung-galaxy-a17-2025/"
+  },
+  {
+    "id": "samsung-galaxy-fold",
+    "title": "Samsung Galaxy Fold",
+    "category": "foldable",
+    "width": 645,
+    "height": 800,
+    "screen": {
+      "x": 12,
+      "y": 15,
+      "width": 619,
+      "height": 772,
+      "radius": 0
+    },
+    "aspect": 0.800518,
+    "asset": "./samsung-galaxy-fold.png",
+    "source": "https://www.webmobilefirst.com/mockups/samsung-galaxy-fold/"
+  },
+  {
+    "id": "samsung-galaxy-fold2",
+    "title": "Samsung Galaxy Z Fold 2 unfolded",
+    "category": "foldable",
+    "width": 645,
+    "height": 800,
+    "screen": {
+      "x": 12,
+      "y": 15,
+      "width": 619,
+      "height": 772,
+      "radius": 0
+    },
+    "aspect": 0.800518,
+    "asset": "./samsung-galaxy-fold2.png",
+    "source": "https://www.webmobilefirst.com/mockups/samsung-galaxy-fold2/"
+  },
+  {
+    "id": "samsung-galaxy-note20-ultra",
+    "title": "Samsung Galaxy Note20 Ultra",
+    "category": "phone",
+    "width": 371,
+    "height": 800,
+    "screen": {
+      "x": 4,
+      "y": 10,
+      "width": 360,
+      "height": 773,
+      "radius": 0
+    },
+    "aspect": 0.465718,
+    "asset": "./samsung-galaxy-note20-ultra.png",
+    "source": "https://www.webmobilefirst.com/mockups/samsung-galaxy-note20-ultra/"
+  },
+  {
+    "id": "samsung-galaxy-s20",
+    "title": "Samsung Galaxy S20",
+    "category": "phone",
+    "width": 368,
+    "height": 800,
+    "screen": {
+      "x": 20,
+      "y": 15,
+      "width": 327,
+      "height": 766,
+      "radius": 3
+    },
+    "aspect": 0.425587,
+    "asset": "./samsung-galaxy-s20.png",
+    "source": "https://www.webmobilefirst.com/mockups/samsung-galaxy-s20/"
+  },
+  {
+    "id": "samsung-galaxy-s21-ultra",
+    "title": "Samsung Galaxy S21 Ultra",
+    "category": "phone",
+    "width": 369,
+    "height": 800,
+    "screen": {
+      "x": 10,
+      "y": 12,
+      "width": 347,
+      "height": 771,
+      "radius": 5
+    },
+    "aspect": 0.448768,
+    "asset": "./samsung-galaxy-s21-ultra.png",
+    "source": "https://www.webmobilefirst.com/mockups/samsung-galaxy-s21-ultra/"
+  },
+  {
+    "id": "samsung-galaxy-s22-2022",
+    "title": "Samsung Galaxy S22",
+    "category": "phone",
+    "width": 388,
+    "height": 800,
+    "screen": {
+      "x": 15,
+      "y": 15,
+      "width": 355,
+      "height": 769,
+      "radius": 7
+    },
+    "aspect": 0.459038,
+    "asset": "./samsung-galaxy-s22-2022.png",
+    "source": "https://www.webmobilefirst.com/mockups/samsung-galaxy-s22-2022/"
+  },
+  {
+    "id": "samsung-galaxy-s22-plus-2022",
+    "title": "Samsung Galaxy S22+",
+    "category": "phone",
+    "width": 388,
+    "height": 800,
+    "screen": {
+      "x": 15,
+      "y": 15,
+      "width": 355,
+      "height": 769,
+      "radius": 7
+    },
+    "aspect": 0.459038,
+    "asset": "./samsung-galaxy-s22-plus-2022.png",
+    "source": "https://www.webmobilefirst.com/mockups/samsung-galaxy-s22-plus-2022/"
+  },
+  {
+    "id": "samsung-galaxy-s22-ultra-2022",
+    "title": "Samsung Galaxy S22 ULTRA",
+    "category": "phone",
+    "width": 379,
+    "height": 800,
+    "screen": {
+      "x": 5,
+      "y": 6,
+      "width": 366,
+      "height": 786,
+      "radius": 0
+    },
+    "aspect": 0.466837,
+    "asset": "./samsung-galaxy-s22-ultra-2022.png",
+    "source": "https://www.webmobilefirst.com/mockups/samsung-galaxy-s22-ultra-2022/"
+  },
+  {
+    "id": "samsung-galaxy-s24-2024",
+    "title": "Samsung Galaxy S24",
+    "category": "phone",
+    "width": 386,
+    "height": 800,
+    "screen": {
+      "x": 14,
+      "y": 15,
+      "width": 356,
+      "height": 771,
+      "radius": 6
+    },
+    "aspect": 0.461738,
+    "asset": "./samsung-galaxy-s24-2024.png",
+    "source": "https://www.webmobilefirst.com/mockups/samsung-galaxy-s24-2024/"
+  },
+  {
+    "id": "samsung-galaxy-s24-ultra-2024",
+    "title": "Samsung Galaxy S24 Ultra",
+    "category": "phone",
+    "width": 391,
+    "height": 800,
+    "screen": {
+      "x": 17,
+      "y": 15,
+      "width": 355,
+      "height": 768,
+      "radius": 0
+    },
+    "aspect": 0.458115,
+    "asset": "./samsung-galaxy-s24-ultra-2024.png",
+    "source": "https://www.webmobilefirst.com/mockups/samsung-galaxy-s24-ultra-2024/"
+  },
+  {
+    "id": "samsung-galaxy-s26-ultra-2026",
+    "title": "Galaxy S26 ULTRA",
+    "category": "phone",
+    "width": 385,
+    "height": 800,
+    "screen": {
+      "x": 12,
+      "y": 11,
+      "width": 359,
+      "height": 777,
+      "radius": 4
+    },
+    "aspect": 0.460746,
+    "asset": "./samsung-galaxy-s26-ultra-2026.png",
+    "source": "https://www.webmobilefirst.com/mockups/samsung-galaxy-s26-ultra-2026/"
+  },
+  {
+    "id": "samsung-galaxy-tab-active5-pro-5g-entreprise-edition-2026",
+    "title": "Samsung Galaxy Tab Active5 Pro 5G",
+    "category": "tablet",
+    "width": 800,
+    "height": 560,
+    "screen": {
+      "x": 42,
+      "y": 55,
+      "width": 716,
+      "height": 447,
+      "radius": 0
+    },
+    "aspect": 1.608989,
+    "asset": "./samsung-galaxy-tab-active5-pro-5g-entreprise-edition-2026.png",
+    "source": "https://www.webmobilefirst.com/mockups/samsung-galaxy-tab-active5-pro-5g-entreprise-edition-2026/"
+  },
+  {
+    "id": "samsung-galaxy-tab-s7",
+    "title": "Samsung Galaxy Tab S7",
+    "category": "tablet",
+    "width": 522,
+    "height": 800,
+    "screen": {
+      "x": 27,
+      "y": 27,
+      "width": 466,
+      "height": 746,
+      "radius": 0
+    },
+    "aspect": 0.621477,
+    "asset": "./samsung-galaxy-tab-s7.png",
+    "source": "https://www.webmobilefirst.com/mockups/samsung-galaxy-tab-s7/"
+  },
+  {
+    "id": "samsung-galaxy-z-flip3-2021",
+    "title": "Samsung Galaxy Z Flip3",
+    "category": "phone",
+    "width": 356,
+    "height": 800,
+    "screen": {
+      "x": 22,
+      "y": 21,
+      "width": 309,
+      "height": 757,
+      "radius": 3
+    },
+    "aspect": 0.40819,
+    "asset": "./samsung-galaxy-z-flip3-2021.png",
+    "source": "https://www.webmobilefirst.com/mockups/samsung-galaxy-z-flip3-2021/"
+  },
+  {
+    "id": "samsung-galaxy-z-fold8-folded-2026",
+    "title": "Samsung Galaxy Z Fold8 folded",
+    "category": "foldable",
+    "width": 532,
+    "height": 800,
+    "screen": {
+      "x": 30,
+      "y": 23,
+      "width": 477,
+      "height": 754,
+      "radius": 1
+    },
+    "aspect": 0.632626,
+    "asset": "./samsung-galaxy-z-fold8-folded-2026.png",
+    "source": "https://www.webmobilefirst.com/mockups/samsung-galaxy-z-fold8-folded-2026/"
+  },
+  {
+    "id": "samsung-galaxy-z-fold8-unfolded-2026",
+    "title": "Samsung Galaxy Z Fold8 unfolded",
+    "category": "foldable",
+    "width": 800,
+    "height": 612,
+    "screen": {
+      "x": 17,
+      "y": 18,
+      "width": 763,
+      "height": 575,
+      "radius": 0
+    },
+    "aspect": 1.329268,
+    "asset": "./samsung-galaxy-z-fold8-unfolded-2026.png",
+    "source": "https://www.webmobilefirst.com/mockups/samsung-galaxy-z-fold8-unfolded-2026/"
+  },
+  {
+    "id": "samsung-smart-tv",
+    "title": "Samsung Smart TV",
+    "category": "desktop",
+    "width": 800,
+    "height": 498,
+    "screen": {
+      "x": 5,
+      "y": 5,
+      "width": 790,
+      "height": 444,
+      "radius": 1
+    },
+    "aspect": 1.779279,
+    "asset": "./samsung-smart-tv.png",
+    "source": "https://www.webmobilefirst.com/mockups/samsung-smart-tv/"
+  },
+  {
+    "id": "samsung-smart-tv-neo-qled-4k-55",
+    "title": "Samsung Smart TV NEO QLED 4K 55\"",
+    "category": "desktop",
+    "width": 800,
+    "height": 498,
+    "screen": {
+      "x": 5,
+      "y": 5,
+      "width": 790,
+      "height": 444,
+      "radius": 1
+    },
+    "aspect": 1.779279,
+    "asset": "./samsung-smart-tv-neo-qled-4k-55.png",
+    "source": "https://www.webmobilefirst.com/mockups/samsung-smart-tv-neo-qled-4k-55/"
+  },
+  {
+    "id": "self-service-kiosk",
+    "title": "Self service kiosk",
+    "category": "desktop",
+    "width": 365,
+    "height": 800,
+    "screen": {
+      "x": 39,
+      "y": 40,
+      "width": 286,
+      "height": 508,
+      "radius": 0
+    },
+    "aspect": 0.561024,
+    "asset": "./self-service-kiosk.png",
+    "source": "https://www.webmobilefirst.com/mockups/self-service-kiosk/"
+  },
+  {
+    "id": "sonoff-nspanel-pro",
+    "title": "Sonoff NSPanel Pro",
+    "category": "tablet",
+    "width": 797,
+    "height": 800,
+    "screen": {
+      "x": 60,
+      "y": 64,
+      "width": 675,
+      "height": 675,
+      "radius": 0
+    },
+    "aspect": 1.001493,
+    "asset": "./sonoff-nspanel-pro.png",
+    "source": "https://www.webmobilefirst.com/mockups/sonoff-nspanel-pro/"
+  },
+  {
+    "id": "tpe-pax-a920-pro",
+    "title": "PAX A920 Pro",
+    "category": "phone",
+    "width": 354,
+    "height": 800,
+    "screen": {
+      "x": 33,
+      "y": 157,
+      "width": 286,
+      "height": 574,
+      "radius": 1
+    },
+    "aspect": 0.498258,
+    "asset": "./tpe-pax-a920-pro.png",
+    "source": "https://www.webmobilefirst.com/mockups/tpe-pax-a920-pro/"
+  },
+  {
+    "id": "tv-samsung-the-frame-4k-qled-65-inches",
+    "title": "Samsung The Frame 4K QLED 65\" TV",
+    "category": "desktop",
+    "width": 800,
+    "height": 465,
+    "screen": {
+      "x": 19,
+      "y": 18,
+      "width": 762,
+      "height": 429,
+      "radius": 0
+    },
+    "aspect": 1.791962,
+    "asset": "./tv-samsung-the-frame-4k-qled-65-inches.png",
+    "source": "https://www.webmobilefirst.com/mockups/tv-samsung-the-frame-4k-qled-65-inches/"
+  },
+  {
+    "id": "xiaomi-12-2022",
+    "title": "Xiaomi 12",
+    "category": "phone",
+    "width": 369,
+    "height": 800,
+    "screen": {
+      "x": 11,
+      "y": 15,
+      "width": 344,
+      "height": 765,
+      "radius": 9
+    },
+    "aspect": 0.449673,
+    "asset": "./xiaomi-12-2022.png",
+    "source": "https://www.webmobilefirst.com/mockups/xiaomi-12-2022/"
+  },
+  {
+    "id": "xiaomi-17-2026",
+    "title": "Xiaomi 17",
+    "category": "phone",
+    "width": 385,
+    "height": 800,
+    "screen": {
+      "x": 13,
+      "y": 12,
+      "width": 356,
+      "height": 776,
+      "radius": 15
+    },
+    "aspect": 0.457474,
+    "asset": "./xiaomi-17-2026.png",
+    "source": "https://www.webmobilefirst.com/mockups/xiaomi-17-2026/"
+  },
+  {
+    "id": "xiaomi-17-ultra-2026",
+    "title": "Xiaomi 17 Ultra",
+    "category": "phone",
+    "width": 384,
+    "height": 800,
+    "screen": {
+      "x": 12,
+      "y": 12,
+      "width": 357,
+      "height": 777,
+      "radius": 14
+    },
+    "aspect": 0.459459,
+    "asset": "./xiaomi-17-ultra-2026.png",
+    "source": "https://www.webmobilefirst.com/mockups/xiaomi-17-ultra-2026/"
+  },
+  {
+    "id": "xiaomi-17t-2026",
+    "title": "Xiaomi 17T",
+    "category": "phone",
+    "width": 383,
+    "height": 800,
+    "screen": {
+      "x": 13,
+      "y": 13,
+      "width": 355,
+      "height": 773,
+      "radius": 16
+    },
+    "aspect": 0.45925,
+    "asset": "./xiaomi-17t-2026.png",
+    "source": "https://www.webmobilefirst.com/mockups/xiaomi-17t-2026/"
+  },
+  {
+    "id": "xiaomi-17t-pro-2026",
+    "title": "Xiaomi 17T Pro",
+    "category": "phone",
+    "width": 383,
+    "height": 800,
+    "screen": {
+      "x": 11,
+      "y": 11,
+      "width": 359,
+      "height": 778,
+      "radius": 12
+    },
+    "aspect": 0.46134,
+    "asset": "./xiaomi-17t-pro-2026.png",
+    "source": "https://www.webmobilefirst.com/mockups/xiaomi-17t-pro-2026/"
+  },
+  {
+    "id": "xiaomi-mi-11i",
+    "title": "Xiaomi Mi 11i",
+    "category": "phone",
+    "width": 376,
+    "height": 800,
+    "screen": {
+      "x": 16,
+      "y": 17,
+      "width": 341,
+      "height": 759,
+      "radius": 6
+    },
+    "aspect": 0.447958,
+    "asset": "./xiaomi-mi-11i.png",
+    "source": "https://www.webmobilefirst.com/mockups/xiaomi-mi-11i/"
+  },
+  {
+    "id": "xiaomi-redmi-note-17-2026",
+    "title": "Xiaomi Redmi Note 17",
+    "category": "phone",
+    "width": 376,
+    "height": 800,
+    "screen": {
+      "x": 15,
+      "y": 15,
+      "width": 344,
+      "height": 762,
+      "radius": 12
+    },
+    "aspect": 0.450131,
+    "asset": "./xiaomi-redmi-note-17-2026.png",
+    "source": "https://www.webmobilefirst.com/mockups/xiaomi-redmi-note-17-2026/"
+  },
+  {
+    "id": "zebra-tc78",
+    "title": "Zebra TC78",
+    "category": "phone",
+    "width": 386,
+    "height": 800,
+    "screen": {
+      "x": 37,
+      "y": 98,
+      "width": 312,
+      "height": 618,
+      "radius": 0
+    },
+    "aspect": 0.498371,
+    "asset": "./zebra-tc78.png",
+    "source": "https://www.webmobilefirst.com/mockups/zebra-tc78/"
+  }
+]

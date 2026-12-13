@@ -1,0 +1,5 @@
+# Viewport Lab - responsive website tester
+User-agent: *
+Allow: /
+
+Sitemap: https://samanway-koley.github.io/viewportlab/sitemap.xml
