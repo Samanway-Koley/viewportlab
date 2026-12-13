@@ -35,6 +35,9 @@ Preview one URL at exact mobile, tablet and desktop CSS viewport sizes, side by 
 
 ---
 
+<img width="2867" height="1369" alt="image" src="https://github.com/user-attachments/assets/4cdca7a5-8c1e-4e72-ace2-ac102f33e01f" />
+
+
 ## Overview
 
 Viewport Lab is a responsive website testing workspace that runs entirely in your browser. Enter any URL and see how it renders across many exact CSS viewport sizes **at the same time**, from watches and 320px phones up to 5K and ultrawide monitors.
